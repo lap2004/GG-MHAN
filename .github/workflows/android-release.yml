@@ -1,0 +1,93 @@
+name: Android APK Build and Release
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-android:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Accept Android SDK licenses and ensure API 34
+        run: |
+          echo "ANDROID_HOME=${ANDROID_HOME}"
+          yes | "${ANDROID_HOME}/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null 2>&1 || true
+          "${ANDROID_HOME}/cmdline-tools/latest/bin/sdkmanager" "platform-tools" "platforms;android-34" "build-tools;34.0.0"
+
+      - name: Set up Gradle 8.4
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.4"
+
+      - name: Run Android unit tests and build debug APK
+        working-directory: android/DrugInteractionApp
+        run: gradle testDebugUnitTest assembleDebug --no-daemon --stacktrace
+
+      - name: Prepare release artifacts
+        id: prep
+        run: |
+          mkdir -p release_assets
+          TAG_NAME="${GITHUB_REF_NAME}"
+          APK_NAME="GG-MHAN-${TAG_NAME}-android.apk"
+          cp android/DrugInteractionApp/app/build/outputs/apk/debug/app-debug.apk "release_assets/${APK_NAME}"
+          cp models/onnx/ggmhan_v5_verified.onnx release_assets/ggmhan_v5_verified.onnx
+          (cd release_assets && sha256sum "${APK_NAME}" ggmhan_v5_verified.onnx > SHA256SUMS.txt)
+          ls -lh release_assets
+          echo "apk_name=${APK_NAME}" >> "$GITHUB_OUTPUT"
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: ggmhan-android-artifacts
+          path: release_assets/
+
+      - name: Publish GitHub Release on tag
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          APK_NAME="${{ steps.prep.outputs.apk_name }}"
+          TITLE="GG-MHAN ${TAG}"
+          NOTES=$(cat <<EOF
+          Release ${TAG} for GG-MHAN (source, ONNX model, and Android APK).
+
+          Assets:
+          - ${APK_NAME}: Android APK (API 26+, offline ONNX Runtime Mobile inference).
+          - ggmhan_v5_verified.onnx: Standalone ONNX Opset 14 model (1.65 MB).
+          - SHA256SUMS.txt: Artifact SHA-256 checksums.
+
+          Install: adb install ${APK_NAME}
+          EOF
+          )
+          if gh release view "${TAG}" >/dev/null 2>&1; then
+            gh release edit "${TAG}" --title "${TITLE}" --notes "${NOTES}"
+            gh release upload "${TAG}" \
+              "release_assets/${APK_NAME}" \
+              "release_assets/ggmhan_v5_verified.onnx" \
+              "release_assets/SHA256SUMS.txt" \
+              --clobber
+          else
+            gh release create "${TAG}" \
+              "release_assets/${APK_NAME}" \
+              "release_assets/ggmhan_v5_verified.onnx" \
+              "release_assets/SHA256SUMS.txt" \
+              --title "${TITLE}" \
+              --notes "${NOTES}"
+          fi

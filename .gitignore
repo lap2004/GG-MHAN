@@ -1,0 +1,115 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.venv/
+venv/
+
+# Environment, OS, and IDE
+.env
+.env.example
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Local batch helpers and private/draft documents
+*.bat
+*.docx
+GGMHAN_IEEE_Camera_Ready_Complete.pdf
+README_REPRODUCTION.md
+logs/
+experiments/
+evidence/
+paper/
+
+# Duplicate asset folder (keep android/DrugInteractionApp/)
+android_app/
+
+# Internal docs (keep only Android deployment guide)
+docs/*
+!docs/android_deployment.md
+
+# Internal/legacy scripts (keep core training, evaluation, stats, and ONNX parity scripts)
+tests/camera_ready/
+scripts/audit_*.py
+scripts/remediation_*.py
+scripts/recalculate_*.py
+scripts/reassess_*.py
+scripts/create_v5_manifest.py
+scripts/build_verified_publication_data.py
+scripts/freeze_scientific_results.py
+scripts/generate_camera_ready_figures.py
+scripts/generate_scientific_plots.py
+scripts/reproduce_metrics.py
+scripts/run_ablations.py
+scripts/run_leak_free_experiments.py
+scripts/run_multi_seed_experiments.py
+scripts/run_task_b_context.py
+scripts/run_v3_experiments.py
+scripts/statistical_tests.py
+scripts/statistical_tests_v5.py
+scripts/v5_final_protocol_audit_metrics.py
+scripts/verify_checkpoint_provenance.py
+scripts/verify_data_integrity.py
+scripts/test_fig1_redesign.py
+scripts/render_pdf_pages_qa.py
+scripts/redesign_figures_clean.py
+scripts/validate_and_log_latex.py
+scripts/package_*.py
+
+# Raw/interim datasets (keep processed benchmark files in data/)
+data/raw/*
+!data/raw/README.md
+data/interim/*
+!data/interim/README.md
+
+# Bulk checkpoints (keep seed_42 GG-MHAN reference checkpoints only)
+checkpoints/*
+!checkpoints/v5_fresh_training/
+checkpoints/v5_fresh_training/*
+!checkpoints/v5_fresh_training/transductive/
+checkpoints/v5_fresh_training/transductive/*
+!checkpoints/v5_fresh_training/transductive/ggmhan/
+checkpoints/v5_fresh_training/transductive/ggmhan/*
+!checkpoints/v5_fresh_training/transductive/ggmhan/seed_42/
+checkpoints/v5_fresh_training/transductive/ggmhan/seed_42/*
+!checkpoints/v5_fresh_training/transductive/ggmhan/seed_42/model_best.pt
+
+!checkpoints/publication_verification/
+checkpoints/publication_verification/*
+!checkpoints/publication_verification/edge_disjoint/
+checkpoints/publication_verification/edge_disjoint/*
+!checkpoints/publication_verification/edge_disjoint/ggmhan/
+checkpoints/publication_verification/edge_disjoint/ggmhan/*
+!checkpoints/publication_verification/edge_disjoint/ggmhan/seed_42/
+checkpoints/publication_verification/edge_disjoint/ggmhan/seed_42/*
+!checkpoints/publication_verification/edge_disjoint/ggmhan/seed_42/model_best.pt
+
+# Bulk per-seed raw predictions (keep canonical summary CSV/JSON files)
+results/*
+!results/publication_verification/
+results/publication_verification/*
+!results/publication_verification/*.csv
+!results/publication_verification/edge_disjoint/
+results/publication_verification/edge_disjoint/*
+!results/publication_verification/edge_disjoint/*.csv
+!results/v5_final_protocol/
+!results/v5_remediation/
+results/v5_remediation/*
+!results/v5_remediation/target_edge_masking/
+!results/v5_fresh_training/
+results/v5_fresh_training/*
+!results/v5_fresh_training/*.csv
+
+# Android build artifacts
+android/DrugInteractionApp/.gradle/
+android/DrugInteractionApp/build/
+android/DrugInteractionApp/*/build/
+android/DrugInteractionApp/local.properties
+android/DrugInteractionApp/.idea/
+*.apk
+*.aab

@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drug-interaction-ggmhan"
+version = "1.0.0"
+description = "Graph-Guided Multi-Head Attention Networks for Drug-Drug Interaction Prediction: Leakage-Free Protocols, Mechanistic Auditing, and Clinical Edge Deployment"
+authors = [
+    { name = "PIMA Research Team" }
+]
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.2.0",
+    "torch-geometric>=2.5.0",
+    "numpy>=1.24.0",
+    "scipy>=1.10.0",
+    "pandas>=2.0.0",
+    "scikit-learn>=1.3.0",
+    "rdkit>=2023.9.1",
+    "networkx>=3.0",
+    "matplotlib>=3.7.0",
+    "seaborn>=0.12.0",
+    "tqdm>=4.65.0",
+    "pyyaml>=6.0",
+    "onnx>=1.15.0",
+    "onnxruntime>=1.17.0",
+]
+
+[project.urls]
+Repository = "https://github.com/lap2004/GG-MHAN"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--import-mode=importlib"
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]

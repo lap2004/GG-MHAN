@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">PIMA Drug Interactions</string>
+    <string name="disclaimer_title">Scientific Research Prototype</string>
+    <string name="disclaimer_body">This software is an experimental deep learning research demonstrator developed under the GG-MHAN framework. It is strictly intended for scientific exploration and MUST NOT be used for clinical decision-making or medical diagnosis.</string>
+</resources>
+

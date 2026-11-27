@@ -1,0 +1,27 @@
+# Core Scientific & Deep Learning
+torch>=2.2.0
+torch-geometric>=2.5.0
+numpy>=1.24.0
+scipy>=1.10.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+rdkit>=2023.9.1
+
+# Graph & Network Analysis
+networkx>=3.0
+
+# Visualization & Experiment Tracking
+matplotlib>=3.7.0
+seaborn>=0.12.0
+tqdm>=4.65.0
+pyyaml>=6.0
+
+# Model Export & Edge Deployment
+onnx>=1.15.0
+onnxruntime>=1.17.0
+
+# Optional Desktop Demo UI (desktop_app/)
+streamlit>=1.30.0
+
+# Testing & Quality
+pytest>=7.4.0

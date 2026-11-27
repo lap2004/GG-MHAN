@@ -1,0 +1,27 @@
+claim_source,protocol,model,metric,claimed_value,canonical_value,absolute_error,matches_within_4decimals,discrepancy_classification
+V5 Narrative (Old),transductive,ggmhan,auprc,0.9712,0.9702441684244423,0.0009558315755576752,False,Defective / Mismatched Claim
+V5 Narrative (Old),transductive,ggmhan,brier_score,0.0538,0.06933442695693726,0.015534426956937256,False,Defective / Mismatched Claim
+V5 Remediation Manuscript,transductive,ggmhan,auroc,0.9713,0.9712779919668441,2.2008033155995754e-05,True,Canonical Match
+V5 Remediation Manuscript,transductive,ggmhan,auprc,0.9702,0.9702441684244423,4.4168424442325716e-05,True,Canonical Match
+V5 Remediation Manuscript,transductive,ggmhan,accuracy,0.9176,0.9176314391927776,3.143919277759366e-05,True,Canonical Match
+V5 Remediation Manuscript,transductive,ggmhan,f1,0.9185,0.9184930969694436,6.903030556393297e-06,True,Canonical Match
+V5 Remediation Manuscript,transductive,ggmhan,brier_score,0.0693,0.06933442695693726,3.4426956937255726e-05,True,Canonical Match
+V5 Remediation Manuscript,transductive,ggmhan,ece,0.0563,0.05629859004824771,1.4099517522958571e-06,True,Canonical Match
+V5 Remediation Manuscript,transductive,mlp,auroc,0.9586,0.9585557508614031,4.424913859690793e-05,True,Canonical Match
+V5 Remediation Manuscript,transductive,mlp,auprc,0.9567,0.9566870416363201,1.2958363679871354e-05,True,Canonical Match
+V5 Remediation Manuscript,transductive,mlp,f1,0.8943,0.8942824191428059,1.7580857194055e-05,True,Canonical Match
+V5 Remediation Manuscript,transductive,mlp,accuracy,0.8931,0.8930961232076473,3.8767923526972226e-06,True,Canonical Match
+V5 Remediation Manuscript,transductive,gat,auroc,0.9358,0.9358031162975143,3.116297514371702e-06,True,Canonical Match
+V5 Remediation Manuscript,transductive,gat,auprc,0.9281,0.9280619672174495,3.803278255054554e-05,True,Canonical Match
+V5 Remediation Manuscript,transductive,gat,f1,0.8686,0.8685627563790094,3.7243620990667914e-05,True,Canonical Match
+Chat Narrative Response (Erroneous),coldstart,ggmhan,auroc,0.6308,0.7048219213076014,0.07402192130760132,False,Defective / Mismatched Claim
+Chat Narrative Response (Erroneous),coldstart,mlp,auroc,0.6636,0.7375941456279318,0.07399414562793183,False,Defective / Mismatched Claim
+V5 Narrative (Old),coldstart,ggmhan,auprc,0.6558,0.6975392880397996,0.04173928803979954,False,Defective / Mismatched Claim
+V5 Narrative (Old),coldstart,ggmhan,accuracy,0.6493,0.6308499297905901,0.01845007020940992,False,Defective / Mismatched Claim
+V5 Narrative (Old),coldstart,ggmhan,brier_score,0.2198,0.34926874369227046,0.12946874369227046,False,Defective / Mismatched Claim
+V5 Remediation Manuscript,coldstart,ggmhan,auroc,0.7048,0.7048219213076014,2.1921307601369122e-05,True,Canonical Match
+V5 Remediation Manuscript,coldstart,ggmhan,accuracy,0.6308,0.6308499297905901,4.992979059004199e-05,True,Canonical Match
+V5 Remediation Manuscript,coldstart,mlp,auroc,0.7376,0.7375941456279318,5.854372068236913e-06,True,Canonical Match
+V5 Remediation Manuscript,coldstart,mlp,accuracy,0.6796,0.679603716049349,3.7160493490118185e-06,True,Canonical Match
+V5 Remediation Manuscript,coldstart,gat,auroc,0.6427,0.6427497399089865,4.973990898649028e-05,True,Canonical Match
+V5 Remediation Manuscript,coldstart,gat,accuracy,0.5145,0.5144532796083648,4.672039163511332e-05,True,Canonical Match

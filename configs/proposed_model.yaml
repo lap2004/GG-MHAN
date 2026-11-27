@@ -1,0 +1,25 @@
+model:
+  name: "gg_mhan"
+  in_dim: 256
+  embed_dim: 128
+  num_heads: 4
+  num_relations: 4
+  bias_dim: 5
+  num_layers: 2
+  dropout: 0.1
+
+data:
+  processed_dir: "data/processed"
+  split_type: "random_pair"
+  train_ratio: 0.8
+  val_ratio: 0.1
+  batch_size: 64
+  seed: 42
+
+training:
+  epochs: 25
+  lr: 0.001
+  weight_decay: 0.0001
+  patience: 8
+  checkpoint_dir: "checkpoints"
+

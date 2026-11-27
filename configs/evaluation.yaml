@@ -1,0 +1,12 @@
+evaluation:
+  checkpoint_dir: "checkpoints"
+  processed_dir: "data/processed"
+  results_dir: "results"
+  batch_size: 64
+  seed: 42
+  models_to_evaluate:
+    - "baseline_mlp"
+    - "baseline_gat"
+    - "gg_mhan"
+  generate_plots: true
+

@@ -1,0 +1,2564 @@
+{
+  "DB00252": {
+    "id": "DB00252",
+    "name": "Phenytoin",
+    "smiles": "C1=CC=C(C=C1)C2(C(=O)NC(=O)N2)C3=CC=CC=C3",
+    "cid": 1775
+  },
+  "DB00834": {
+    "id": "DB00834",
+    "name": "Mifepristone",
+    "smiles": "CC#CC1(CCC2C1(CC(C3=C4CCC(=O)C=C4CCC23)C5=CC=C(C=C5)N(C)C)C)O",
+    "cid": 55245
+  },
+  "DB00715": {
+    "id": "DB00715",
+    "name": "Paroxetine",
+    "smiles": "C1CNCC(C1C2=CC=C(C=C2)F)COC3=CC4=C(C=C3)OCO4",
+    "cid": 43815
+  },
+  "DB00752": {
+    "id": "DB00752",
+    "name": "Tranylcypromine",
+    "smiles": "C1C(C1N)C2=CC=CC=C2",
+    "cid": 5530
+  },
+  "DB00780": {
+    "id": "DB00780",
+    "name": "Phenelzine",
+    "smiles": "C1=CC=C(C=C1)CCNN",
+    "cid": 3675
+  },
+  "DB00682": {
+    "id": "DB00682",
+    "name": "Warfarin",
+    "smiles": "CC(=O)CC(C1=CC=CC=C1)C2=C(C3=CC=CC=C3OC2=O)O",
+    "cid": 54678486
+  },
+  "DB01609": {
+    "id": "DB01609",
+    "name": "Deferasirox",
+    "smiles": "C1=CC=C(C(=C1)C2=NN(C(=N2)C3=CC=CC=C3O)C4=CC=C(C=C4)C(=O)O)O",
+    "cid": 214348
+  },
+  "DB00220": {
+    "id": "DB00220",
+    "name": "Nelfinavir",
+    "smiles": "CC1=C(C=CC=C1O)C(=O)NC(CSC2=CC=CC=C2)C(CN3CC4CCCCC4CC3C(=O)NC(C)(C)C)O",
+    "cid": 64143
+  },
+  "DB00470": {
+    "id": "DB00470",
+    "name": "Tetrahydrocannabinol",
+    "smiles": "CCCCCC1=CC(=C2C3C=C(CCC3C(OC2=C1)(C)C)C)O",
+    "cid": 16078
+  },
+  "DB00363": {
+    "id": "DB00363",
+    "name": "Clozapine",
+    "smiles": "CN1CCN(CC1)C2=NC3=C(C=CC(=C3)Cl)NC4=CC=CC=C42",
+    "cid": 135398737
+  },
+  "DB00956": {
+    "id": "DB00956",
+    "name": "Hydrocodone",
+    "smiles": "CN1CCC23C4C1CC5=C2C(=C(C=C5)OC)OC3C(=O)CC4",
+    "cid": 5284569
+  },
+  "DB00503": {
+    "id": "DB00503",
+    "name": "Ritonavir",
+    "smiles": "CC(C)C1=NC(=CS1)CN(C)C(=O)NC(C(C)C)C(=O)NC(CC2=CC=CC=C2)CC(C(CC3=CC=CC=C3)NC(=O)OCC4=CN=CS4)O",
+    "cid": 392622
+  },
+  "DB00794": {
+    "id": "DB00794",
+    "name": "Primidone",
+    "smiles": "CCC1(C(=O)NCNC1=O)C2=CC=CC=C2",
+    "cid": 4909
+  },
+  "DB01238": {
+    "id": "DB01238",
+    "name": "Aripiprazole",
+    "smiles": "C1CC(=O)NC2=C1C=CC(=C2)OCCCCN3CCN(CC3)C4=C(C(=CC=C4)Cl)Cl",
+    "cid": 60795
+  },
+  "DB01320": {
+    "id": "DB01320",
+    "name": "Fosphenytoin",
+    "smiles": "C1=CC=C(C=C1)C2(C(=O)N(C(=O)N2)COP(=O)(O)O)C3=CC=CC=C3",
+    "cid": 56339
+  },
+  "DB01232": {
+    "id": "DB01232",
+    "name": "Saquinavir",
+    "smiles": "CC(C)(C)NC(=O)C1CC2CCCCC2CN1CC(C(CC3=CC=CC=C3)NC(=O)C(CC(=O)N)NC(=O)C4=NC5=CC=CC=C5C=C4)O",
+    "cid": 441243
+  },
+  "DB01418": {
+    "id": "DB01418",
+    "name": "Acenocoumarol",
+    "smiles": "CC(=O)CC(C1=CC=C(C=C1)[N+](=O)[O-])C2=C(C3=CC=CC=C3OC2=O)O",
+    "cid": 54676537
+  },
+  "DB00564": {
+    "id": "DB00564",
+    "name": "Carbamazepine",
+    "smiles": "C1=CC=C2C(=C1)C=CC3=CC=CC=C3N2C(=O)N",
+    "cid": 2554
+  },
+  "DB00215": {
+    "id": "DB00215",
+    "name": "Citalopram",
+    "smiles": "CN(C)CCCC1(C2=C(CO1)C=C(C=C2)C#N)C3=CC=C(C=C3)F",
+    "cid": 2771
+  },
+  "DB08912": {
+    "id": "DB08912",
+    "name": "Dabrafenib",
+    "smiles": "CC(C)(C)C1=NC(=C(S1)C2=NC(=NC=C2)N)C3=C(C(=CC=C3)NS(=O)(=O)C4=C(C=CC=C4F)F)F",
+    "cid": 44462760
+  },
+  "DB01254": {
+    "id": "DB01254",
+    "name": "Dasatinib",
+    "smiles": "CC1=C(C(=CC=C1)Cl)NC(=O)C2=CN=C(S2)NC3=CC(=NC(=N3)C)N4CCN(CC4)CCO",
+    "cid": 3062316
+  },
+  "DB01403": {
+    "id": "DB01403",
+    "name": "Levomepromazine",
+    "smiles": "CC(CN1C2=CC=CC=C2SC3=C1C=C(C=C3)OC)CN(C)C",
+    "cid": 72287
+  },
+  "DB00484": {
+    "id": "DB00484",
+    "name": "Brimonidine",
+    "smiles": "C1CN=C(N1)NC2=C(C3=NC=CN=C3C=C2)Br",
+    "cid": 2435
+  },
+  "DB00898": {
+    "id": "DB00898",
+    "name": "Ethanol",
+    "smiles": "CCO",
+    "cid": 702
+  },
+  "DB00864": {
+    "id": "DB00864",
+    "name": "Tacrolimus",
+    "smiles": "CC1CC(C2C(CC(C(O2)(C(=O)C(=O)N3CCCCC3C(=O)OC(C(C(CC(=O)C(C=C(C1)C)CC=C)O)C)C(=CC4CCC(C(C4)OC)O)C)O)C)OC)OC",
+    "cid": 445643
+  },
+  "DB09063": {
+    "id": "DB09063",
+    "name": "Ceritinib",
+    "smiles": "CC1=CC(=C(C=C1C2CCNCC2)OC(C)C)NC3=NC=C(C(=N3)NC4=CC=CC=C4S(=O)(=O)C(C)C)Cl",
+    "cid": 57379345
+  },
+  "DB01264": {
+    "id": "DB01264",
+    "name": "Darunavir",
+    "smiles": "CC(C)CN(CC(C(CC1=CC=CC=C1)NC(=O)OC2COC3C2CCO3)O)S(=O)(=O)C4=CC=C(C=C4)N",
+    "cid": 213039
+  },
+  "DB09054": {
+    "id": "DB09054",
+    "name": "Idelalisib",
+    "smiles": "CCC(C1=NC2=C(C(=CC=C2)F)C(=O)N1C3=CC=CC=C3)NC4=NC=NC5=C4NC=N5",
+    "cid": 11625818
+  },
+  "DB00176": {
+    "id": "DB00176",
+    "name": "Fluvoxamine",
+    "smiles": "COCCCCC(=NOCCN)C1=CC=C(C=C1)C(F)(F)F",
+    "cid": 5324346
+  },
+  "DB01026": {
+    "id": "DB01026",
+    "name": "1-(4-(4-((2-(2,4-Dichlorophenyl)-2-(1H-imidazol-1-ylmethyl)-1,3-dioxolan-4-yl)methoxy)phenyl)piperazin-1-yl)ethanone",
+    "smiles": "CC(=O)N1CCN(CC1)C2=CC=C(C=C2)OCC3COC(O3)(CN4C=CN=C4)C5=C(C=C(C=C5)Cl)Cl",
+    "cid": 3823
+  },
+  "DB00661": {
+    "id": "DB00661",
+    "name": "Verapamil",
+    "smiles": "CC(C)C(CCCN(C)CCC1=CC(=C(C=C1)OC)OC)(C#N)C2=CC(=C(C=C2)OC)OC",
+    "cid": 2520
+  },
+  "DB00266": {
+    "id": "DB00266",
+    "name": "Dicoumarol",
+    "smiles": "C1=CC=C2C(=C1)C(=C(C(=O)O2)CC3=C(C4=CC=CC=C4OC3=O)O)O",
+    "cid": 54676038
+  },
+  "DB00196": {
+    "id": "DB00196",
+    "name": "Fluconazole",
+    "smiles": "C1=CC(=C(C=C1F)F)C(CN2C=NC=N2)(CN3C=NC=N3)O",
+    "cid": 3365
+  },
+  "DB00945": {
+    "id": "DB00945",
+    "name": "Aspirin",
+    "smiles": "CC(=O)OC1=CC=CC=C1C(=O)O",
+    "cid": 2244
+  },
+  "DB00734": {
+    "id": "DB00734",
+    "name": "Risperidone",
+    "smiles": "CC1=C(C(=O)N2CCCCC2=N1)CCN3CCC(CC3)C4=NOC5=C4C=CC(=C5)F",
+    "cid": 5073
+  },
+  "DB01167": {
+    "id": "DB01167",
+    "name": "Itraconazole",
+    "smiles": "CCC(C)N1C(=O)N(C=N1)C2=CC=C(C=C2)N3CCN(CC3)C4=CC=C(C=C4)OCC5COC(O5)(CN6C=NC=N6)C7=C(C=C(C=C7)Cl)Cl",
+    "cid": 55283
+  },
+  "DB09118": {
+    "id": "DB09118",
+    "name": "Stiripentol",
+    "smiles": "CC(C)(C)C(C=CC1=CC2=C(C=C1)OCO2)O",
+    "cid": 5311454
+  },
+  "DB06290": {
+    "id": "DB06290",
+    "name": "Unii-9WS5RD66HZ",
+    "smiles": "CC1=C(C=CC2=C1N=C(C=C2OC3CC4C(C3)C(=O)N(CCCCC=CC5CC5(NC4=O)C(=O)NS(=O)(=O)C6CC6)C)C7=NC(=CS7)C(C)C)OC",
+    "cid": 118984465
+  },
+  "DB00653": {
+    "id": "DB00653",
+    "name": "Sulfuric acid magnesium salt (1:1)",
+    "smiles": "[O-]S(=O)(=O)[O-].[Mg+2]",
+    "cid": 24083
+  },
+  "DB01072": {
+    "id": "DB01072",
+    "name": "Atazanavir",
+    "smiles": "CC(C)(C)C(C(=O)NC(CC1=CC=CC=C1)C(CN(CC2=CC=C(C=C2)C3=CC=CC=N3)NC(=O)C(C(C)(C)C)NC(=O)OC)O)NC(=O)OC",
+    "cid": 148192
+  },
+  "DB01021": {
+    "id": "DB01021",
+    "name": "Trichlormethiazide",
+    "smiles": "C1=C2C(=CC(=C1Cl)S(=O)(=O)N)S(=O)(=O)NC(N2)C(Cl)Cl",
+    "cid": 5560
+  },
+  "DB00091": {
+    "id": "DB00091",
+    "name": "Cyclosporin A",
+    "smiles": "CCC1C(=O)N(CC(=O)N(C(C(=O)NC(C(=O)N(C(C(=O)NC(C(=O)NC(C(=O)N(C(C(=O)N(C(C(=O)N(C(C(=O)N(C(C(=O)N1)C(C(C)CC=CC)O)C)C(C)C)C)CC(C)C)C)CC(C)C)C)C)C)CC(C)C)C)C(C)C)CC(C)C)C)C",
+    "cid": 5284373
+  },
+  "DB00582": {
+    "id": "DB00582",
+    "name": "Voriconazole",
+    "smiles": "CC(C1=NC=NC=C1F)C(CN2C=NC=N2)(C3=C(C=C(C=C3)F)F)O",
+    "cid": 71616
+  },
+  "DB00559": {
+    "id": "DB00559",
+    "name": "Bosentan",
+    "smiles": "CC(C)(C)C1=CC=C(C=C1)S(=O)(=O)NC2=C(C(=NC(=N2)C3=NC=CC=N3)OCCO)OC4=CC=CC=C4OC",
+    "cid": 104865
+  },
+  "DB01211": {
+    "id": "DB01211",
+    "name": "Clarithromycin",
+    "smiles": "CCC1C(C(C(C(=O)C(CC(C(C(C(C(C(=O)O1)C)OC2CC(C(C(O2)C)O)(C)OC)C)OC3C(C(CC(O3)C)N(C)C)O)(C)OC)C)C)O)(C)O",
+    "cid": 84029
+  },
+  "DB00450": {
+    "id": "DB00450",
+    "name": "Droperidol",
+    "smiles": "C1CN(CC=C1N2C3=CC=CC=C3NC2=O)CCCC(=O)C4=CC=C(C=C4)F",
+    "cid": 3168
+  },
+  "DB00648": {
+    "id": "DB00648",
+    "name": "Mitotane",
+    "smiles": "C1=CC=C(C(=C1)C(C2=CC=C(C=C2)Cl)C(Cl)Cl)Cl",
+    "cid": 4211
+  },
+  "DB00307": {
+    "id": "DB00307",
+    "name": "Bexarotene",
+    "smiles": "CC1=CC2=C(C=C1C(=C)C3=CC=C(C=C3)C(=O)O)C(CCC2(C)C)(C)C",
+    "cid": 82146
+  },
+  "DB00321": {
+    "id": "DB00321",
+    "name": "Amitriptyline",
+    "smiles": "CN(C)CCC=C1C2=CC=CC=C2CCC3=CC=CC=C31",
+    "cid": 2160
+  },
+  "DB01045": {
+    "id": "DB01045",
+    "name": "Rifampicin",
+    "smiles": "CC1C=CC=C(C(=O)NC2=C(C(=C3C(=C2O)C(=C(C4=C3C(=O)C(O4)(OC=CC(C(C(C(C(C(C1O)C)O)C)OC(=O)C)C)OC)C)C)O)O)C=NN5CCN(CC5)C)C",
+    "cid": 135398735
+  },
+  "DB00476": {
+    "id": "DB00476",
+    "name": "Duloxetine",
+    "smiles": "CNCCC(C1=CC=CS1)OC2=CC=CC3=CC=CC=C32",
+    "cid": 60835
+  },
+  "DB01174": {
+    "id": "DB01174",
+    "name": "Phenobarbital",
+    "smiles": "CCC1(C(=O)NC(=O)NC1=O)C2=CC=CC=C2",
+    "cid": 4763
+  },
+  "DB00921": {
+    "id": "DB00921",
+    "name": "Buprenorphine",
+    "smiles": "CC(C)(C)C(C)(C1CC23CCC1(C4C25CCN(C3CC6=C5C(=C(C=C6)O)O4)CC7CC7)OC)O",
+    "cid": 644073
+  },
+  "DB05521": {
+    "id": "DB05521",
+    "name": "Telaprevir",
+    "smiles": "CCCC(C(=O)C(=O)NC1CC1)NC(=O)C2C3CCCC3CN2C(=O)C(C(C)(C)C)NC(=O)C(C4CCCCC4)NC(=O)C5=NC=CN=C5",
+    "cid": 3010818
+  },
+  "DB09065": {
+    "id": "DB09065",
+    "name": "Cobicistat",
+    "smiles": "CC(C)C1=NC(=CS1)CN(C)C(=O)NC(CCN2CCOCC2)C(=O)NC(CCC(CC3=CC=CC=C3)NC(=O)OCC4=CN=CS4)CC5=CC=CC=C5",
+    "cid": 25151504
+  },
+  "DB08895": {
+    "id": "DB08895",
+    "name": "Tofacitinib",
+    "smiles": "CC1CCN(CC1N(C)C2=NC=NC3=C2C=CN3)C(=O)CC#N",
+    "cid": 9926791
+  },
+  "DB09034": {
+    "id": "DB09034",
+    "name": "Suvorexant",
+    "smiles": "CC1CCN(CCN1C(=O)C2=C(C=CC(=C2)C)N3N=CC=N3)C4=NC5=C(O4)C=CC(=C5)Cl",
+    "cid": 24965990
+  },
+  "DB00418": {
+    "id": "DB00418",
+    "name": "Secobarbital",
+    "smiles": "CCCC(C)C1(C(=O)NC(=O)NC1=O)CC=C",
+    "cid": 5193
+  },
+  "DB00193": {
+    "id": "DB00193",
+    "name": "Tramadol",
+    "smiles": "CN(C)CC1CCCCC1(C2=CC(=CC=C2)OC)O",
+    "cid": 33741
+  },
+  "DB09073": {
+    "id": "DB09073",
+    "name": "Palbociclib",
+    "smiles": "CC1=C(C(=O)N(C2=NC(=NC=C12)NC3=NC=C(C=C3)N4CCNCC4)C5CCCC5)C(=O)C",
+    "cid": 5330286
+  },
+  "DB00333": {
+    "id": "DB00333",
+    "name": "Methadone",
+    "smiles": "CCC(=O)C(CC(C)N(C)C)(C1=CC=CC=C1)C2=CC=CC=C2",
+    "cid": 4095
+  },
+  "DB08820": {
+    "id": "DB08820",
+    "name": "Ivacaftor",
+    "smiles": "CC(C)(C)C1=CC(=C(C=C1NC(=O)C2=CNC3=CC=CC=C3C2=O)O)C(C)(C)C",
+    "cid": 16220172
+  },
+  "DB00204": {
+    "id": "DB00204",
+    "name": "Dofetilide",
+    "smiles": "CN(CCC1=CC=C(C=C1)NS(=O)(=O)C)CCOC2=CC=C(C=C2)NS(=O)(=O)C",
+    "cid": 71329
+  },
+  "DB00224": {
+    "id": "DB00224",
+    "name": "Indinavir",
+    "smiles": "CC(C)(C)NC(=O)C1CN(CCN1CC(CC(CC2=CC=CC=C2)C(=O)NC3C(CC4=CC=CC=C34)O)O)CC5=CN=CC=C5",
+    "cid": 5362440
+  },
+  "DB06204": {
+    "id": "DB06204",
+    "name": "Tapentadol",
+    "smiles": "CCC(C1=CC(=CC=C1)O)C(C)CN(C)C",
+    "cid": 9838022
+  },
+  "DB01149": {
+    "id": "DB01149",
+    "name": "Nefazodone",
+    "smiles": "CCC1=NN(C(=O)N1CCOC2=CC=CC=C2)CCCN3CCN(CC3)C4=CC(=CC=C4)Cl",
+    "cid": 4449
+  },
+  "DB01100": {
+    "id": "DB01100",
+    "name": "Pimozide",
+    "smiles": "C1CN(CCC1N2C3=CC=CC=C3NC2=O)CCCC(C4=CC=C(C=C4)F)C5=CC=C(C=C5)F",
+    "cid": 16362
+  },
+  "DB00972": {
+    "id": "DB00972",
+    "name": "Azelastine",
+    "smiles": "CN1CCCC(CC1)N2C(=O)C3=CC=CC=C3C(=N2)CC4=CC=C(C=C4)Cl",
+    "cid": 2267
+  },
+  "DB01017": {
+    "id": "DB01017",
+    "name": "Minocycline",
+    "smiles": "CN(C)C1C2CC3CC4=C(C=CC(=C4C(=C3C(=O)C2(C(=C(C1=O)C(=O)N)O)O)O)O)N(C)C",
+    "cid": 54675783
+  },
+  "DB00374": {
+    "id": "DB00374",
+    "name": "Treprostinil",
+    "smiles": "CCCCCC(CCC1C(CC2C1CC3=C(C2)C(=CC=C3)OCC(=O)O)O)O",
+    "cid": 6918140
+  },
+  "DB00872": {
+    "id": "DB00872",
+    "name": "Conivaptan",
+    "smiles": "CC1=NC2=C(N1)CCN(C3=CC=CC=C32)C(=O)C4=CC=C(C=C4)NC(=O)C5=CC=CC=C5C6=CC=CC=C6",
+    "cid": 151171
+  },
+  "DB00673": {
+    "id": "DB00673",
+    "name": "Aprepitant",
+    "smiles": "CC(C1=CC(=CC(=C1)C(F)(F)F)C(F)(F)F)OC2C(N(CCO2)CC3=NNC(=O)N3)C4=CC=C(C=C4)F",
+    "cid": 135413536
+  },
+  "DB00214": {
+    "id": "DB00214",
+    "name": "Torasemide",
+    "smiles": "CC1=CC(=CC=C1)NC2=C(C=NC=C2)S(=O)(=O)NC(=O)NC(C)C",
+    "cid": 41781
+  },
+  "DB00468": {
+    "id": "DB00468",
+    "name": "Quinine",
+    "smiles": "COC1=CC2=C(C=CN=C2C=C1)C(C3CC4CCN3CC4C=C)O",
+    "cid": 3034034
+  },
+  "DB00007": {
+    "id": "DB00007",
+    "name": "Leuprolide",
+    "smiles": "CCNC(=O)C1CCCN1C(=O)C(CCCN=C(N)N)NC(=O)C(CC(C)C)NC(=O)C(CC(C)C)NC(=O)C(CC2=CC=C(C=C2)O)NC(=O)C(CO)NC(=O)C(CC3=CNC4=CC=CC=C43)NC(=O)C(CC5=CN=CN5)NC(=O)C6CCC(=O)N6",
+    "cid": 657181
+  },
+  "DB00615": {
+    "id": "DB00615",
+    "name": "Mycobutin",
+    "smiles": "CC1C=CC=C(C(=O)N=C2C(=C3C(=C4C2=NC5(N4)CCN(CC5)CC(C)C)C6=C(C(=C3O)C)OC(C6=O)(OC=CC(C(C(C(C(C(C1O)C)O)C)OC(=O)C)C)OC)C)O)C",
+    "cid": 135398743
+  },
+  "DB06717": {
+    "id": "DB06717",
+    "name": "Fosaprepitant",
+    "smiles": "CC(C1=CC(=CC(=C1)C(F)(F)F)C(F)(F)F)OC2C(N(CCO2)CC3=NN(C(=O)N3)P(=O)(O)O)C4=CC=C(C=C4)F",
+    "cid": 135413538
+  },
+  "DB01263": {
+    "id": "DB01263",
+    "name": "Posaconazole",
+    "smiles": "CCC(C(C)O)N1C(=O)N(C=N1)C2=CC=C(C=C2)N3CCN(CC3)C4=CC=C(C=C4)OCC5CC(OC5)(CN6C=NC=N6)C7=C(C=C(C=C7)F)F",
+    "cid": 468595
+  },
+  "DB01041": {
+    "id": "DB01041",
+    "name": "Thalidomide",
+    "smiles": "C1CC(=O)NC(=O)C1N2C(=O)C3=CC=CC=C3C2=O",
+    "cid": 5426
+  },
+  "DB00425": {
+    "id": "DB00425",
+    "name": "Zolpidem",
+    "smiles": "CC1=CC=C(C=C1)C2=C(N3C=C(C=CC3=N2)C)CC(=O)N(C)C",
+    "cid": 5732
+  },
+  "DB08873": {
+    "id": "DB08873",
+    "name": "Boceprevir",
+    "smiles": "CC1(C2C1C(N(C2)C(=O)C(C(C)(C)C)NC(=O)NC(C)(C)C)C(=O)NC(CC3CCC3)C(=O)C(=O)N)C",
+    "cid": 10324367
+  },
+  "DB00932": {
+    "id": "DB00932",
+    "name": "Tipranavir",
+    "smiles": "CCCC1(CC(=C(C(=O)O1)C(CC)C2=CC(=CC=C2)NS(=O)(=O)C3=NC=C(C=C3)C(F)(F)F)O)CCC4=CC=CC=C4",
+    "cid": 54682461
+  },
+  "DB00186": {
+    "id": "DB00186",
+    "name": "Lorazepam",
+    "smiles": "C1=CC=C(C(=C1)C2=NC(C(=O)NC3=C2C=C(C=C3)Cl)O)Cl",
+    "cid": 3958
+  },
+  "DB00366": {
+    "id": "DB00366",
+    "name": "Doxylamine",
+    "smiles": "CC(C1=CC=CC=C1)(C2=CC=CC=N2)OCCN(C)C",
+    "cid": 3162
+  },
+  "DB00182": {
+    "id": "DB00182",
+    "name": "Amphetamine",
+    "smiles": "CC(CC1=CC=CC=C1)N",
+    "cid": 3007
+  },
+  "DB00370": {
+    "id": "DB00370",
+    "name": "Mirtazapine",
+    "smiles": "CN1CCN2C(C1)C3=CC=CC=C3CC4=C2N=CC=C4",
+    "cid": 4205
+  },
+  "DB00422": {
+    "id": "DB00422",
+    "name": "Methylphenidate",
+    "smiles": "COC(=O)C(C1CCCCN1)C2=CC=CC=C2",
+    "cid": 4158
+  },
+  "DB06335": {
+    "id": "DB06335",
+    "name": "Saxagliptin",
+    "smiles": "C1C2CC2N(C1C#N)C(=O)C(C34CC5CC(C3)CC(C5)(C4)O)N",
+    "cid": 11243969
+  },
+  "DB00672": {
+    "id": "DB00672",
+    "name": "Chlorpropamide",
+    "smiles": "CCCNC(=O)NS(=O)(=O)C1=CC=C(C=C1)Cl",
+    "cid": 2727
+  },
+  "DB08883": {
+    "id": "DB08883",
+    "name": "Perampanel",
+    "smiles": "C1=CC=C(C=C1)N2C=C(C=C(C2=O)C3=CC=CC=C3C#N)C4=CC=CC=N4",
+    "cid": 9924495
+  },
+  "DB00181": {
+    "id": "DB00181",
+    "name": "Baclofen",
+    "smiles": "C1=CC(=CC=C1C(CC(=O)O)CN)Cl",
+    "cid": 2284
+  },
+  "DB00557": {
+    "id": "DB00557",
+    "name": "Hydroxyzine",
+    "smiles": "C1CN(CCN1CCOCCO)C(C2=CC=CC=C2)C3=CC=C(C=C3)Cl",
+    "cid": 3658
+  },
+  "DB00502": {
+    "id": "DB00502",
+    "name": "Haloperidol",
+    "smiles": "C1CN(CCC1(C2=CC=C(C=C2)Cl)O)CCCC(=O)C3=CC=C(C=C3)F",
+    "cid": 3559
+  },
+  "DB01224": {
+    "id": "DB01224",
+    "name": "Quetiapine",
+    "smiles": "C1CN(CCN1CCOCCO)C2=NC3=CC=CC=C3SC4=CC=CC=C42",
+    "cid": 5002
+  },
+  "DB00486": {
+    "id": "DB00486",
+    "name": "Nabilone",
+    "smiles": "CCCCCCC(C)(C)C1=CC(=C2C3CC(=O)CCC3C(OC2=C1)(C)C)O",
+    "cid": 5284592
+  },
+  "DB08933": {
+    "id": "DB08933",
+    "name": "Luliconazole",
+    "smiles": "C1C(SC(=C(C#N)N2C=CN=C2)S1)C3=C(C=C(C=C3)Cl)Cl",
+    "cid": 3003141
+  },
+  "DB00312": {
+    "id": "DB00312",
+    "name": "Pentobarbital",
+    "smiles": "CCCC(C)C1(C(=O)NC(=O)NC1=O)CC",
+    "cid": 4737
+  },
+  "DB00622": {
+    "id": "DB00622",
+    "name": "Nicardipine",
+    "smiles": "CC1=C(C(C(=C(N1)C)C(=O)OCCN(C)CC2=CC=CC=C2)C3=CC(=CC=C3)[N+](=O)[O-])C(=O)OC",
+    "cid": 4474
+  },
+  "DB00222": {
+    "id": "DB00222",
+    "name": "1H-Pyrrole-1-carboxamide, 3-ethyl-2,5-dihydro-4-methyl-N-2-4-(trans-4-methylcyclohexyl)aminocarbonylaminosulfonylphenylethyl-2-oxo-",
+    "smiles": "CCC1=C(CN(C1=O)C(=O)NCCC2=CC=C(C=C2)S(=O)(=O)NC(=O)NC3CCC(CC3)C)C",
+    "cid": 3476
+  },
+  "DB01120": {
+    "id": "DB01120",
+    "name": "Gliclazide",
+    "smiles": "CC1=CC=C(C=C1)S(=O)(=O)NC(=O)NN2CC3CCCC3C2",
+    "cid": 3475
+  },
+  "DB00268": {
+    "id": "DB00268",
+    "name": "Ropinirole",
+    "smiles": "CCCN(CCC)CCC1=C2CC(=O)NC2=CC=C1",
+    "cid": 5095
+  },
+  "DB09128": {
+    "id": "DB09128",
+    "name": "Brexpiprazole",
+    "smiles": "C1CN(CCN1CCCCOC2=CC3=C(C=C2)C=CC(=O)N3)C4=C5C=CSC5=CC=C4",
+    "cid": 11978813
+  },
+  "DB01624": {
+    "id": "DB01624",
+    "name": "Zuclopenthixol",
+    "smiles": "C1CN(CCN1CCC=C2C3=CC=CC=C3SC4=C2C=C(C=C4)Cl)CCO",
+    "cid": 5311507
+  },
+  "DB00420": {
+    "id": "DB00420",
+    "name": "Promazine",
+    "smiles": "CN(C)CCCN1C2=CC=CC=C2SC3=CC=CC=C31",
+    "cid": 4926
+  },
+  "DB01175": {
+    "id": "DB01175",
+    "name": "Escitalopram",
+    "smiles": "CN(C)CCCC1(C2=C(CO1)C=C(C=C2)C#N)C3=CC=C(C=C3)F",
+    "cid": 146570
+  },
+  "DB00477": {
+    "id": "DB00477",
+    "name": "Chlorpromazine",
+    "smiles": "CN(C)CCCN1C2=CC=CC=C2SC3=C1C=C(C=C3)Cl",
+    "cid": 2726
+  },
+  "DB00865": {
+    "id": "DB00865",
+    "name": "Benzphetamine",
+    "smiles": "CC(CC1=CC=CC=C1)N(C)CC2=CC=CC=C2",
+    "cid": 5311017
+  },
+  "DB00343": {
+    "id": "DB00343",
+    "name": "Diltiazem",
+    "smiles": "CC(=O)OC1C(SC2=CC=CC=C2N(C1=O)CCN(C)C)C3=CC=C(C=C3)OC",
+    "cid": 39186
+  },
+  "DB01142": {
+    "id": "DB01142",
+    "name": "(Z)-Doxepin",
+    "smiles": "CN(C)CCC=C1C2=CC=CC=C2COC3=CC=CC=C31",
+    "cid": 667468
+  },
+  "DB00697": {
+    "id": "DB00697",
+    "name": "Tizanidine",
+    "smiles": "C1CN=C(N1)NC2=C(C=CC3=NSN=C32)Cl",
+    "cid": 5487
+  },
+  "DB00346": {
+    "id": "DB00346",
+    "name": "Alfuzosin",
+    "smiles": "CN(CCCNC(=O)C1CCCO1)C2=NC3=CC(=C(C=C3C(=N2)N)OC)OC",
+    "cid": 2092
+  },
+  "DB00273": {
+    "id": "DB00273",
+    "name": "Topiramate",
+    "smiles": "CC1(OC2COC3(C(C2O1)OC(O3)(C)C)COS(=O)(=O)N)C",
+    "cid": 5284627
+  },
+  "DB00104": {
+    "id": "DB00104",
+    "name": "Octreotide",
+    "smiles": "CC(C1C(=O)NC(CSSCC(C(=O)NC(C(=O)NC(C(=O)NC(C(=O)N1)CCCCN)CC2=CNC3=CC=CC=C32)CC4=CC=CC=C4)NC(=O)C(CC5=CC=CC=C5)N)C(=O)NC(CO)C(C)O)O",
+    "cid": 448601
+  },
+  "DB00540": {
+    "id": "DB00540",
+    "name": "Nortriptyline",
+    "smiles": "CNCCC=C1C2=CC=CC=C2CCC3=CC=CC=C31",
+    "cid": 4543
+  },
+  "DB00543": {
+    "id": "DB00543",
+    "name": "Amoxapine",
+    "smiles": "C1CN(CCN1)C2=NC3=CC=CC=C3OC4=C2C=C(C=C4)Cl",
+    "cid": 2170
+  },
+  "DB01656": {
+    "id": "DB01656",
+    "name": "Roflumilast",
+    "smiles": "C1CC1COC2=C(C=CC(=C2)C(=O)NC3=C(C=NC=C3Cl)Cl)OC(F)F",
+    "cid": 449193
+  },
+  "DB00344": {
+    "id": "DB00344",
+    "name": "Protriptyline",
+    "smiles": "CNCCCC1C2=CC=CC=C2C=CC3=CC=CC=C13",
+    "cid": 4976
+  },
+  "DB01104": {
+    "id": "DB01104",
+    "name": "Sertraline",
+    "smiles": "CNC1CCC(C2=CC=CC=C12)C3=CC(=C(C=C3)Cl)Cl",
+    "cid": 68617
+  },
+  "DB00243": {
+    "id": "DB00243",
+    "name": "Ranolazine",
+    "smiles": "CC1=C(C(=CC=C1)C)NC(=O)CN2CCN(CC2)CC(COC3=CC=CC=C3OC)O",
+    "cid": 56959
+  },
+  "DB00387": {
+    "id": "DB00387",
+    "name": "Procyclidine",
+    "smiles": "C1CCC(CC1)C(CCN2CCCC2)(C3=CC=CC=C3)O",
+    "cid": 4919
+  },
+  "DB00413": {
+    "id": "DB00413",
+    "name": "Pramipexole",
+    "smiles": "CCCNC1CCC2=C(C1)SC(=N2)N",
+    "cid": 119570
+  },
+  "DB04855": {
+    "id": "DB04855",
+    "name": "Dronedarone",
+    "smiles": "CCCCC1=C(C2=C(O1)C=CC(=C2)NS(=O)(=O)C)C(=O)C3=CC=C(C=C3)OCCCN(CCCC)CCCC",
+    "cid": 208898
+  },
+  "DB00408": {
+    "id": "DB00408",
+    "name": "Loxapine",
+    "smiles": "CN1CCN(CC1)C2=NC3=CC=CC=C3OC4=C2C=C(C=C4)Cl",
+    "cid": 3964
+  },
+  "DB01097": {
+    "id": "DB01097",
+    "name": "Leflunomide",
+    "smiles": "CC1=C(C=NO1)C(=O)NC2=CC=C(C=C2)C(F)(F)F",
+    "cid": 3899
+  },
+  "DB01319": {
+    "id": "DB01319",
+    "name": "Fosamprenavir",
+    "smiles": "CC(C)CN(CC(C(CC1=CC=CC=C1)NC(=O)OC2CCOC2)OP(=O)(O)O)S(=O)(=O)C3=CC=C(C=C3)N",
+    "cid": 131536
+  },
+  "DB09068": {
+    "id": "DB09068",
+    "name": "Vortioxetine",
+    "smiles": "CC1=CC(=C(C=C1)SC2=CC=CC=C2N3CCNCC3)C",
+    "cid": 9966051
+  },
+  "DB06605": {
+    "id": "DB06605",
+    "name": "Apixaban",
+    "smiles": "COC1=CC=C(C=C1)N2C3=C(CCN(C3=O)C4=CC=C(C=C4)N5CCCCC5=O)C(=N2)C(=O)N",
+    "cid": 10182969
+  },
+  "DB01353": {
+    "id": "DB01353",
+    "name": "Butobarbital",
+    "smiles": "CCCCC1(C(=O)NC(=O)NC1=O)CC",
+    "cid": 6473
+  },
+  "DB01355": {
+    "id": "DB01355",
+    "name": "Hexobarbital",
+    "smiles": "CC1(C(=O)NC(=O)N(C1=O)C)C2=CCCCC2",
+    "cid": 3608
+  },
+  "DB01354": {
+    "id": "DB01354",
+    "name": "Heptabarbital",
+    "smiles": "CCC1(C(=O)NC(=O)NC1=O)C2=CCCCCC2",
+    "cid": 10518
+  },
+  "DB00997": {
+    "id": "DB00997",
+    "name": "Doxorubicin",
+    "smiles": "CC1C(C(CC(O1)OC2CC(CC3=C2C(=C4C(=C3O)C(=O)C5=C(C4=O)C(=CC=C5)OC)O)(C(=O)CO)O)N)O",
+    "cid": 31703
+  },
+  "DB00908": {
+    "id": "DB00908",
+    "name": "Quinidine",
+    "smiles": "COC1=CC2=C(C=CN=C2C=C1)C(C3CC4CCN3CC4C=C)O",
+    "cid": 441074
+  },
+  "DB05271": {
+    "id": "DB05271",
+    "name": "Rotigotine",
+    "smiles": "CCCN(CCC1=CC=CS1)C2CCC3=C(C2)C=CC=C3O",
+    "cid": 59227
+  },
+  "DB08899": {
+    "id": "DB08899",
+    "name": "Enzalutamide",
+    "smiles": "CC1(C(=O)N(C(=S)N1C2=CC(=C(C=C2)C(=O)NC)F)C3=CC(=C(C=C3)C#N)C(F)(F)F)C",
+    "cid": 15951529
+  },
+  "DB00700": {
+    "id": "DB00700",
+    "name": "Eplerenone",
+    "smiles": "CC12CCC(=O)C=C1CC(C3C24C(O4)CC5(C3CCC56CCC(=O)O6)C)C(=O)OC",
+    "cid": 443872
+  },
+  "DB00332": {
+    "id": "DB00332",
+    "name": "Ipratropium bromide",
+    "smiles": "CC(C)[N+]1(C2CCC1CC(C2)OC(=O)C(CO)C3=CC=CC=C3)C",
+    "cid": 657309
+  },
+  "DB00382": {
+    "id": "DB00382",
+    "name": "Tacrine",
+    "smiles": "C1CCC2=NC3=CC=CC=C3C(=C2C1)N",
+    "cid": 1935
+  },
+  "DB00625": {
+    "id": "DB00625",
+    "name": "Efavirenz",
+    "smiles": "C1CC1C#CC2(C3=C(C=CC(=C3)Cl)NC(=O)O2)C(F)(F)F",
+    "cid": 64139
+  },
+  "DB01171": {
+    "id": "DB01171",
+    "name": "Moclobemide",
+    "smiles": "C1COCCN1CCNC(=O)C2=CC=C(C=C2)Cl",
+    "cid": 4235
+  },
+  "DB04908": {
+    "id": "DB04908",
+    "name": "Flibanserin",
+    "smiles": "C1CN(CCN1CCN2C3=CC=CC=C3NC2=O)C4=CC=CC(=C4)C(F)(F)F",
+    "cid": 6918248
+  },
+  "DB00820": {
+    "id": "DB00820",
+    "name": "Tadalafil",
+    "smiles": "CN1CC(=O)N2C(C1=O)CC3=C(C2C4=CC5=C(C=C4)OCO5)NC6=CC=CC=C36",
+    "cid": 110635
+  },
+  "DB00806": {
+    "id": "DB00806",
+    "name": "Pentoxifylline",
+    "smiles": "CC(=O)CCCCN1C(=O)C2=C(N=CN2C)N(C1=O)C",
+    "cid": 4740
+  },
+  "DB01577": {
+    "id": "DB01577",
+    "name": "Methamphetamine",
+    "smiles": "CC(CC1=CC=CC=C1)NC",
+    "cid": 10836
+  },
+  "DB01267": {
+    "id": "DB01267",
+    "name": "Paliperidone",
+    "smiles": "CC1=C(C(=O)N2CCCC(C2=N1)O)CCN3CCC(CC3)C4=NOC5=C4C=CC(=C5)F",
+    "cid": 115237
+  },
+  "DB00623": {
+    "id": "DB00623",
+    "name": "Fluphenazine",
+    "smiles": "C1CN(CCN1CCCN2C3=CC=CC=C3SC4=C2C=C(C=C4)C(F)(F)F)CCO",
+    "cid": 3372
+  },
+  "DB00831": {
+    "id": "DB00831",
+    "name": "Trifluoperazine",
+    "smiles": "CN1CCN(CC1)CCCN2C3=CC=CC=C3SC4=C2C=C(C=C4)C(F)(F)F",
+    "cid": 5566
+  },
+  "DB00850": {
+    "id": "DB00850",
+    "name": "Perphenazine",
+    "smiles": "C1CN(CCN1CCCN2C3=CC=CC=C3SC4=C2C=C(C=C4)Cl)CCO",
+    "cid": 4748
+  },
+  "DB00501": {
+    "id": "DB00501",
+    "name": "Cimetidine",
+    "smiles": "CC1=C(N=CN1)CSCCNC(=NC)NC#N",
+    "cid": 2756
+  },
+  "DB01118": {
+    "id": "DB01118",
+    "name": "Amiodarone",
+    "smiles": "CCCCC1=C(C2=CC=CC=C2O1)C(=O)C3=CC(=C(C(=C3)I)OCCN(CC)CC)I",
+    "cid": 2157
+  },
+  "DB01623": {
+    "id": "DB01623",
+    "name": "Thiothixene",
+    "smiles": "CN1CCN(CC1)CCC=C2C3=CC=CC=C3SC4=C2C=C(C=C4)S(=O)(=O)N(C)C",
+    "cid": 941651
+  },
+  "DB04884": {
+    "id": "DB04884",
+    "name": "Dapoxetine",
+    "smiles": "CN(C)C(CCOC1=CC=CC2=CC=CC=C21)C3=CC=CC=C3",
+    "cid": 71353
+  },
+  "DB01223": {
+    "id": "DB01223",
+    "name": "Aminophylline",
+    "smiles": "CN1C2=C(C(=O)N(C1=O)C)NC=N2.CN1C2=C(C(=O)N(C1=O)C)NC=N2.C(CN)N",
+    "cid": 9433
+  },
+  "DB00454": {
+    "id": "DB00454",
+    "name": "Meperidine",
+    "smiles": "CCOC(=O)C1(CCN(CC1)C)C2=CC=CC=C2",
+    "cid": 4058
+  },
+  "DB00246": {
+    "id": "DB00246",
+    "name": "Ziprasidone",
+    "smiles": "C1CN(CCN1CCC2=C(C=C3C(=C2)CC(=O)N3)Cl)C4=NSC5=CC=CC=C54",
+    "cid": 60854
+  },
+  "DB05812": {
+    "id": "DB05812",
+    "name": "Abiraterone",
+    "smiles": "CC12CCC(CC1=CCC3C2CCC4(C3CC=C4C5=CN=CC=C5)C)O",
+    "cid": 132971
+  },
+  "DB00862": {
+    "id": "DB00862",
+    "name": "Vardenafil",
+    "smiles": "CCCC1=NC(=C2N1N=C(NC2=O)C3=C(C=CC(=C3)S(=O)(=O)N4CCN(CC4)CC)OCC)C",
+    "cid": 135400189
+  },
+  "DB01234": {
+    "id": "DB01234",
+    "name": "Dexamethasone",
+    "smiles": "CC1CC2C3CCC4=CC(=O)C=CC4(C3(C(CC2(C1(C(=O)CO)O)C)O)F)C",
+    "cid": 5743
+  },
+  "DB00191": {
+    "id": "DB00191",
+    "name": "Phentermine",
+    "smiles": "CC(C)(CC1=CC=CC=C1)N",
+    "cid": 4771
+  },
+  "DB00586": {
+    "id": "DB00586",
+    "name": "Diclofenac",
+    "smiles": "C1=CC=C(C(=C1)CC(=O)O)NC2=C(C=CC=C2Cl)Cl",
+    "cid": 3033
+  },
+  "DB08815": {
+    "id": "DB08815",
+    "name": "Lurasidone",
+    "smiles": "C1CCC(C(C1)CN2CCN(CC2)C3=NSC4=CC=CC=C43)CN5C(=O)C6C7CCC(C7)C6C5=O",
+    "cid": 213046
+  },
+  "DB00433": {
+    "id": "DB00433",
+    "name": "Prochlorperazine",
+    "smiles": "CN1CCN(CC1)CCCN2C3=CC=CC=C3SC4=C2C=C(C=C4)Cl",
+    "cid": 4917
+  },
+  "DB01247": {
+    "id": "DB01247",
+    "name": "Isocarboxazid",
+    "smiles": "CC1=CC(=NO1)C(=O)NNCC2=CC=CC=C2",
+    "cid": 3759
+  },
+  "DB01032": {
+    "id": "DB01032",
+    "name": "Probenecid",
+    "smiles": "CCCN(CCC)S(=O)(=O)C1=CC=C(C=C1)C(=O)O",
+    "cid": 4911
+  },
+  "DB01590": {
+    "id": "DB01590",
+    "name": "Everolimus",
+    "smiles": "CC1CCC2CC(C(=CC=CC=CC(CC(C(=O)C(C(C(=CC(C(=O)CC(OC(=O)C3CCCCN3C(=O)C(=O)C1(O2)O)C(C)CC4CCC(C(C4)OC)OCCO)C)C)O)OC)C)C)C)OC",
+    "cid": 6442177
+  },
+  "DB00208": {
+    "id": "DB00208",
+    "name": "Ticlopidine",
+    "smiles": "C1CN(CC2=C1SC=C2)CC3=CC=CC=C3Cl",
+    "cid": 5472
+  },
+  "DB06228": {
+    "id": "DB06228",
+    "name": "Rivaroxaban",
+    "smiles": "C1COCC(=O)N1C2=CC=C(C=C2)N3CC(OC3=O)CNC(=O)C4=CC=C(S4)Cl",
+    "cid": 9875401
+  },
+  "DB09272": {
+    "id": "DB09272",
+    "name": "Eluxadoline",
+    "smiles": "CC1=CC(=CC(=C1CC(C(=O)N(CC2=CC(=C(C=C2)OC)C(=O)O)C(C)C3=NC=C(N3)C4=CC=CC=C4)N)C)C(=O)N",
+    "cid": 11250029
+  },
+  "DB00490": {
+    "id": "DB00490",
+    "name": "Buspirone",
+    "smiles": "C1CCC2(C1)CC(=O)N(C(=O)C2)CCCCN3CCN(CC3)C4=NC=CC=N4",
+    "cid": 2477
+  },
+  "DB00569": {
+    "id": "DB00569",
+    "name": "Heparin Pentasaccharide",
+    "smiles": "COC1C(C(C(C(O1)COS(=O)(=O)O)OC2C(C(C(C(O2)C(=O)O)OC3C(C(C(C(O3)COS(=O)(=O)O)OC4C(C(C(C(O4)C(=O)O)OC5C(C(C(C(O5)COS(=O)(=O)O)O)O)NS(=O)(=O)O)O)O)OS(=O)(=O)O)NS(=O)(=O)O)O)OS(=O)(=O)O)O)NS(=O)(=O)O",
+    "cid": 5282448
+  },
+  "DB06589": {
+    "id": "DB06589",
+    "name": "Pazopanib",
+    "smiles": "CC1=C(C=C(C=C1)NC2=NC=CC(=N2)N(C)C3=CC4=NN(C(=C4C=C3)C)C)S(=O)(=O)N",
+    "cid": 10113978
+  },
+  "DB08976": {
+    "id": "DB08976",
+    "name": "Floctafenine",
+    "smiles": "C1=CC=C(C(=C1)C(=O)OCC(CO)O)NC2=C3C=CC=C(C3=NC=C2)C(F)(F)F",
+    "cid": 3360
+  },
+  "DB08918": {
+    "id": "DB08918",
+    "name": "Levomilnacipran",
+    "smiles": "CCN(CC)C(=O)C1(CC1CN)C2=CC=CC=C2",
+    "cid": 6917779
+  },
+  "DB09220": {
+    "id": "DB09220",
+    "name": "Nicorandil",
+    "smiles": "C1=CC(=CN=C1)C(=O)NCCO[N+](=O)[O-]",
+    "cid": 47528
+  },
+  "DB01233": {
+    "id": "DB01233",
+    "name": "Metoclopramide",
+    "smiles": "CCN(CC)CCNC(=O)C1=CC(=C(C=C1OC)N)Cl",
+    "cid": 4168
+  },
+  "DB00188": {
+    "id": "DB00188",
+    "name": "Bortezomib",
+    "smiles": "B(C(CC(C)C)NC(=O)C(CC1=CC=CC=C1)NC(=O)C2=NC=CN=C2)(O)O",
+    "cid": 387447
+  },
+  "DB06203": {
+    "id": "DB06203",
+    "name": "Alogliptin",
+    "smiles": "CN1C(=O)C=C(N(C1=O)CC2=CC=CC=C2C#N)N3CCCC(C3)N",
+    "cid": 11450633
+  },
+  "DB06724": {
+    "id": "DB06724",
+    "name": "Calcium Carbonate",
+    "smiles": "C(=O)([O-])[O-].[Ca+2]",
+    "cid": 10112
+  },
+  "DB00938": {
+    "id": "DB00938",
+    "name": "Salmeterol",
+    "smiles": "C1=CC=C(C=C1)CCCCOCCCCCCNCC(C2=CC(=C(C=C2)O)CO)O",
+    "cid": 5152
+  },
+  "DB00717": {
+    "id": "DB00717",
+    "name": "Norethindrone",
+    "smiles": "CC12CCC3C(C1CCC2(C#C)O)CCC4=CC(=O)CCC34",
+    "cid": 6230
+  },
+  "DB01193": {
+    "id": "DB01193",
+    "name": "Acebutolol",
+    "smiles": "CCCC(=O)NC1=CC(=C(C=C1)OCC(CNC(C)C)O)C(=O)C",
+    "cid": 1978
+  },
+  "DB01136": {
+    "id": "DB01136",
+    "name": "Carvedilol",
+    "smiles": "COC1=CC=CC=C1OCCNCC(COC2=CC=CC3=C2C4=CC=CC=C4N3)O",
+    "cid": 2585
+  },
+  "DB08865": {
+    "id": "DB08865",
+    "name": "Crizotinib",
+    "smiles": "CC(C1=C(C=CC(=C1Cl)F)Cl)OC2=C(N=CC(=C2)C3=CN(N=C3)C4CCNCC4)N",
+    "cid": 11626560
+  },
+  "DB00211": {
+    "id": "DB00211",
+    "name": "Midodrine",
+    "smiles": "COC1=CC(=C(C=C1)OC)C(CNC(=O)CN)O",
+    "cid": 4195
+  },
+  "DB09039": {
+    "id": "DB09039",
+    "name": "N-((1R,2R)-2-(2,3-Dihydro-1,4-benzodioxin-6-yl)-2-hydroxy-1-(1-pyrrolidinylmethyl)ethyl)octanamide",
+    "smiles": "CCCCCCCC(=O)NC(CN1CCCC1)C(C2=CC3=C(C=C2)OCCO3)O",
+    "cid": 23652731
+  },
+  "DB00924": {
+    "id": "DB00924",
+    "name": "Cyclobenzaprine",
+    "smiles": "CN(C)CCC=C1C2=CC=CC=C2C=CC3=CC=CC=C31",
+    "cid": 2895
+  },
+  "DB00946": {
+    "id": "DB00946",
+    "name": "Phenprocoumon",
+    "smiles": "CCC(C1=CC=CC=C1)C2=C(C3=CC=CC=C3OC2=O)O",
+    "cid": 54680692
+  },
+  "DB00498": {
+    "id": "DB00498",
+    "name": "Phenindione",
+    "smiles": "C1=CC=C(C=C1)C2C(=O)C3=CC=CC=C3C2=O",
+    "cid": 4760
+  },
+  "DB01076": {
+    "id": "DB01076",
+    "name": "Atorvastatin",
+    "smiles": "CC(C)C1=C(C(=C(N1CCC(CC(CC(=O)O)O)O)C2=CC=C(C=C2)F)C3=CC=CC=C3)C(=O)NC4=CC=CC=C4",
+    "cid": 60823
+  },
+  "DB04272": {
+    "id": "DB04272",
+    "name": "Citric Acid",
+    "smiles": "C(C(=O)O)C(CC(=O)O)(C(=O)O)O",
+    "cid": 311
+  },
+  "DB00814": {
+    "id": "DB00814",
+    "name": "Meloxicam",
+    "smiles": "CC1=CN=C(S1)NC(=O)C2=C(C3=CC=CC=C3S(=O)(=O)N2C)O",
+    "cid": 54677470
+  },
+  "DB01560": {
+    "id": "DB01560",
+    "name": "Cathinone",
+    "smiles": "CC(C(=O)C1=CC=CC=C1)N",
+    "cid": 62258
+  },
+  "DB08794": {
+    "id": "DB08794",
+    "name": "Ethyl Biscoumacetate",
+    "smiles": "CCOC(=O)C(C1=C(C2=CC=CC=C2OC1=O)O)C3=C(C4=CC=CC=C4OC3=O)O",
+    "cid": 54685524
+  },
+  "DB04861": {
+    "id": "DB04861",
+    "name": "Nebivolol",
+    "smiles": "C1CC2=C(C=CC(=C2)F)OC1C(CNCC(C3CCC4=C(O3)C=CC(=C4)F)O)O",
+    "cid": 71301
+  },
+  "DB09123": {
+    "id": "DB09123",
+    "name": "Dienogest",
+    "smiles": "CC12CCC3=C4CCC(=O)C=C4CCC3C1CCC2(CC#N)O",
+    "cid": 68861
+  },
+  "DB00269": {
+    "id": "DB00269",
+    "name": "Chlorotrianisene",
+    "smiles": "COC1=CC=C(C=C1)C(=C(C2=CC=C(C=C2)OC)Cl)C3=CC=C(C=C3)OC",
+    "cid": 11289
+  },
+  "DB01208": {
+    "id": "DB01208",
+    "name": "Sparfloxacin",
+    "smiles": "CC1CN(CC(N1)C)C2=C(C(=C3C(=C2F)N(C=C(C3=O)C(=O)O)C4CC4)N)F",
+    "cid": 60464
+  },
+  "DB09242": {
+    "id": "DB09242",
+    "name": "Moxonidine",
+    "smiles": "CC1=NC(=C(C(=N1)Cl)NC2=NCCN2)OC",
+    "cid": 4810
+  },
+  "DB00675": {
+    "id": "DB00675",
+    "name": "Tamoxifen",
+    "smiles": "CCC(=C(C1=CC=CC=C1)C2=CC=C(C=C2)OCCN(C)C)C3=CC=CC=C3",
+    "cid": 2733526
+  },
+  "DB00816": {
+    "id": "DB00816",
+    "name": "Metaproterenol",
+    "smiles": "CC(C)NCC(C1=CC(=CC(=C1)O)O)O",
+    "cid": 4086
+  },
+  "DB00656": {
+    "id": "DB00656",
+    "name": "Trazodone",
+    "smiles": "C1CN(CCN1CCCN2C(=O)N3C=CC=CC3=N2)C4=CC(=CC=C4)Cl",
+    "cid": 5533
+  },
+  "DB06702": {
+    "id": "DB06702",
+    "name": "Fesoterodine",
+    "smiles": "CC(C)C(=O)OC1=C(C=C(C=C1)CO)C(CCN(C(C)C)C(C)C)C2=CC=CC=C2",
+    "cid": 6918558
+  },
+  "DB01182": {
+    "id": "DB01182",
+    "name": "Propafenone",
+    "smiles": "CCCNCC(COC1=CC=CC=C1C(=O)CCC2=CC=CC=C2)O",
+    "cid": 4932
+  },
+  "DB00808": {
+    "id": "DB00808",
+    "name": "Indapamide",
+    "smiles": "CC1CC2=CC=CC=C2N1NC(=O)C3=CC(=C(C=C3)Cl)S(=O)(=O)N",
+    "cid": 3702
+  },
+  "DB00554": {
+    "id": "DB00554",
+    "name": "Piroxicam",
+    "smiles": "CN1C(=C(C2=CC=CC=C2S1(=O)=O)O)C(=O)NC3=CC=CC=N3",
+    "cid": 54676228
+  },
+  "DB01115": {
+    "id": "DB01115",
+    "name": "Nifedipine",
+    "smiles": "CC1=C(C(C(=C(N1)C)C(=O)OC)C2=CC=CC=C2[N+](=O)[O-])C(=O)OC",
+    "cid": 4485
+  },
+  "DB01268": {
+    "id": "DB01268",
+    "name": "Sunitinib",
+    "smiles": "CCN(CC)CCNC(=O)C1=C(NC(=C1C)C=C2C3=C(C=CC(=C3)F)NC2=O)C",
+    "cid": 5329102
+  },
+  "DB00541": {
+    "id": "DB00541",
+    "name": "(+)-Vincristine",
+    "smiles": "CCC1(CC2CC(C3=C(CCN(C2)C1)C4=CC=CC=C4N3)(C5=C(C=C6C(=C5)C78CCN9C7C(C=CC9)(C(C(C8N6C=O)(C(=O)OC)O)OC(=O)C)CC)OC)C(=O)OC)O",
+    "cid": 5388993
+  },
+  "DB06288": {
+    "id": "DB06288",
+    "name": "Amisulpride",
+    "smiles": "CCN1CCCC1CNC(=O)C2=CC(=C(C=C2OC)N)S(=O)(=O)CC",
+    "cid": 2159
+  },
+  "DB01278": {
+    "id": "DB01278",
+    "name": "CID 137699448",
+    "smiles": "CCC(C)C(C(=O)NC(CC(C)C)C(=O)N1CCCC1C(=O)N2CCCC2C(=O)NC(C(C)O)C(=O)NC(CC(=O)N)C(=O)NC(C(C)C)C(=O)NCC(=O)NC(CO)C(=O)NC(CC(=O)N)C(=O)NC(C(C)O)C(=O)NC(CC3=CC=C(C=C3)O)C(=O)N)NC(=O)C4CCCN4C(=O)CNC(=O)C(CC5=CC=CC=C5)NC(=O)C(CC(=O)N)NC(=O)C(CC(=O)N)NC(=O)C(CO)NC(=O)C(CO)NC(=O)C(CC6=CN=CN6)NC(=O)C(C(C)C)NC(=O)C(CC(C)C)NC(=O)C(CC7=CC=CC=C7)NC(=O)C(CC(=O)N)NC(=O)C(C)NC(=O)C(CC(C)C)NC(=O)C(CCCNC(=N)N)NC(=O)C(CCC(=O)N)NC(=O)C(C(C)O)NC(=O)C(C)NC(=O)C8CSSCC(C(=O)NC(C(=O)NC(C(=O)NC(C(=O)NC(C(=O)N8)C(C)O)C)C(C)O)CC(=O)N)NC(=O)C(CCCCN)N",
+    "cid": 137699448
+  },
+  "DB00427": {
+    "id": "DB00427",
+    "name": "Triprolidine",
+    "smiles": "CC1=CC=C(C=C1)C(=CCN2CCCC2)C3=CC=CC=N3",
+    "cid": 5282443
+  },
+  "DB00555": {
+    "id": "DB00555",
+    "name": "Lamotrigine",
+    "smiles": "C1=CC(=C(C(=C1)Cl)Cl)C2=C(N=C(N=N2)N)N",
+    "cid": 3878
+  },
+  "DB08827": {
+    "id": "DB08827",
+    "name": "Lomitapide",
+    "smiles": "C1CN(CCC1NC(=O)C2=CC=CC=C2C3=CC=C(C=C3)C(F)(F)F)CCCCC4(C5=CC=CC=C5C6=CC=CC=C64)C(=O)NCC(F)(F)F",
+    "cid": 9853053
+  },
+  "DB00999": {
+    "id": "DB00999",
+    "name": "Hydrochlorothiazide",
+    "smiles": "C1NC2=CC(=C(C=C2S(=O)(=O)N1)S(=O)(=O)N)Cl",
+    "cid": 3639
+  },
+  "DB01119": {
+    "id": "DB01119",
+    "name": "Diazoxide",
+    "smiles": "CC1=NS(=O)(=O)C2=C(N1)C=CC(=C2)Cl",
+    "cid": 3019
+  },
+  "DB09076": {
+    "id": "DB09076",
+    "name": "Umeclidinium",
+    "smiles": "C1C[N+]2(CCC1(CC2)C(C3=CC=CC=C3)(C4=CC=CC=C4)O)CCOCC5=CC=CC=C5",
+    "cid": 11519070
+  },
+  "DB01409": {
+    "id": "DB01409",
+    "name": "(3H)tiotropium",
+    "smiles": "C[N+]1(C2CC(CC1C3C2O3)OC(=O)C(C4=CC=CS4)(C5=CC=CS5)O)C",
+    "cid": 5487427
+  },
+  "DB08897": {
+    "id": "DB08897",
+    "name": "Aclidinium",
+    "smiles": "C1C[N+]2(CCC1C(C2)OC(=O)C(C3=CC=CS3)(C4=CC=CS4)O)CCCOC5=CC=CC=C5",
+    "cid": 11434515
+  },
+  "DB00310": {
+    "id": "DB00310",
+    "name": "Chlorthalidone",
+    "smiles": "C1=CC=C2C(=C1)C(=O)NC2(C3=CC(=C(C=C3)Cl)S(=O)(=O)N)O",
+    "cid": 2732
+  },
+  "DB00880": {
+    "id": "DB00880",
+    "name": "Chlorothiazide",
+    "smiles": "C1=C2C(=CC(=C1Cl)S(=O)(=O)N)S(=O)(=O)N=CN2",
+    "cid": 2720
+  },
+  "DB00524": {
+    "id": "DB00524",
+    "name": "Metolazone",
+    "smiles": "CC1NC2=CC(=C(C=C2C(=O)N1C3=CC=CC=C3C)S(=O)(=O)N)Cl",
+    "cid": 4170
+  },
+  "DB00563": {
+    "id": "DB00563",
+    "name": "Methotrexate",
+    "smiles": "CN(CC1=CN=C2C(=N1)C(=NC(=N2)N)N)C3=CC=C(C=C3)C(=O)NC(CCC(=O)O)C(=O)O",
+    "cid": 126941
+  },
+  "DB06636": {
+    "id": "DB06636",
+    "name": "Isavuconazonium",
+    "smiles": "CC(C1=NC(=CS1)C2=CC=C(C=C2)C#N)C(CN3C=[N+](C=N3)C(C)OC(=O)N(C)C4=C(C=CC=N4)COC(=O)CNC)(C5=C(C=CC(=C5)F)F)O",
+    "cid": 6918606
+  },
+  "DB04839": {
+    "id": "DB04839",
+    "name": "Cyproterone Acetate",
+    "smiles": "CC(=O)C1(CCC2C1(CCC3C2C=C(C4=CC(=O)C5CC5C34C)Cl)C)OC(=O)C",
+    "cid": 9880
+  },
+  "DB01392": {
+    "id": "DB01392",
+    "name": "Yohimbine",
+    "smiles": "COC(=O)C1C(CCC2C1CC3C4=C(CCN3C2)C5=CC=CC=C5N4)O",
+    "cid": 8969
+  },
+  "DB09075": {
+    "id": "DB09075",
+    "name": "Edoxaban",
+    "smiles": "CN1CCC2=C(C1)SC(=N2)C(=O)NC3CC(CCC3NC(=O)C(=O)NC4=NC=C(C=C4)Cl)C(=O)N(C)C",
+    "cid": 10280735
+  },
+  "DB06207": {
+    "id": "DB06207",
+    "name": "Silodosin",
+    "smiles": "CC(CC1=CC2=C(C(=C1)C(=O)N)N(CC2)CCCO)NCCOC3=CC=CC=C3OCC(F)(F)F",
+    "cid": 5312125
+  },
+  "DB00440": {
+    "id": "DB00440",
+    "name": "Trimethoprim",
+    "smiles": "COC1=CC(=CC(=C1OC)OC)CC2=CN=C(N=C2N)N",
+    "cid": 5578
+  },
+  "DB00358": {
+    "id": "DB00358",
+    "name": "Mefloquine",
+    "smiles": "C1CCNC(C1)C(C2=CC(=NC3=C2C=CC=C3C(F)(F)F)C(F)(F)F)O",
+    "cid": 4046
+  },
+  "DB00975": {
+    "id": "DB00975",
+    "name": "Dipyridamole",
+    "smiles": "C1CCN(CC1)C2=NC(=NC3=C2N=C(N=C3N4CCCCC4)N(CCO)CCO)N(CCO)CCO",
+    "cid": 3108
+  },
+  "DB01576": {
+    "id": "DB01576",
+    "name": "Dextroamphetamine",
+    "smiles": "CC(CC1=CC=CC=C1)N",
+    "cid": 5826
+  },
+  "DB02703": {
+    "id": "DB02703",
+    "name": "Fusidic Acid",
+    "smiles": "CC1C2CCC3(C(C2(CCC1O)C)C(CC4C3(CC(C4=C(CCC=C(C)C)C(=O)O)OC(=O)C)C)O)C",
+    "cid": 3000226
+  },
+  "DB01173": {
+    "id": "DB01173",
+    "name": "Orphenadrine",
+    "smiles": "CC1=CC=CC=C1C(C2=CC=CC=C2)OCCN(C)C",
+    "cid": 4601
+  },
+  "DB00237": {
+    "id": "DB00237",
+    "name": "Butabarbital",
+    "smiles": "CCC(C)C1(C(=O)NC(=O)NC1=O)CC",
+    "cid": 2479
+  },
+  "DB00765": {
+    "id": "DB00765",
+    "name": "Metyrosine",
+    "smiles": "CC(CC1=CC=C(C=C1)O)(C(=O)O)N",
+    "cid": 441350
+  },
+  "DB00474": {
+    "id": "DB00474",
+    "name": "Methohexital",
+    "smiles": "CCC#CC(C)C1(C(=O)NC(=O)N(C1=O)C)CC=C",
+    "cid": 9034
+  },
+  "DB00014": {
+    "id": "DB00014",
+    "name": "Goserelin",
+    "smiles": "CC(C)CC(C(=O)NC(CCCN=C(N)N)C(=O)N1CCCC1C(=O)NNC(=O)N)NC(=O)C(COC(C)(C)C)NC(=O)C(CC2=CC=C(C=C2)O)NC(=O)C(CO)NC(=O)C(CC3=CNC4=CC=CC=C43)NC(=O)C(CC5=CN=CN5)NC(=O)C6CCC(=O)N6",
+    "cid": 5311128
+  },
+  "DB00976": {
+    "id": "DB00976",
+    "name": "Telithromycin",
+    "smiles": "CCC1C2(C(C(C(=O)C(CC(C(C(C(=O)C(C(=O)O1)C)C)OC3C(C(CC(O3)C)N(C)C)O)(C)OC)C)C)N(C(=O)O2)CCCCN4C=C(N=C4)C5=CN=CC=C5)C",
+    "cid": 3002190
+  },
+  "DB00390": {
+    "id": "DB00390",
+    "name": "Digoxin",
+    "smiles": "CC1C(C(CC(O1)OC2C(OC(CC2O)OC3C(OC(CC3O)OC4CCC5(C(C4)CCC6C5CC(C7(C6(CCC7C8=CC(=O)OC8)O)C)O)C)C)C)O)O",
+    "cid": 2724385
+  },
+  "DB00277": {
+    "id": "DB00277",
+    "name": "Theophylline",
+    "smiles": "CN1C2=C(C(=O)N(C1=O)C)NC=N2",
+    "cid": 2153
+  },
+  "DB00334": {
+    "id": "DB00334",
+    "name": "Olanzapine",
+    "smiles": "CC1=CC2=C(S1)NC3=CC=CC=C3N=C2N4CCN(CC4)C",
+    "cid": 135398745
+  },
+  "DB00472": {
+    "id": "DB00472",
+    "name": "Fluoxetine",
+    "smiles": "CNCCC(C1=CC=CC=C1)OC2=CC=C(C=C2)C(F)(F)F",
+    "cid": 3386
+  },
+  "DB00295": {
+    "id": "DB00295",
+    "name": "Morphine",
+    "smiles": "CN1CCC23C4C1CC5=C2C(=C(C=C5)O)OC3C(C=C4)O",
+    "cid": 5288826
+  },
+  "DB09072": {
+    "id": "DB09072",
+    "name": "Sodium Oxybate",
+    "smiles": "C(CC(=O)[O-])CO.[Na+]",
+    "cid": 23663870
+  },
+  "DB09042": {
+    "id": "DB09042",
+    "name": "Tedizolid Phosphate",
+    "smiles": "CN1N=C(N=N1)C2=NC=C(C=C2)C3=C(C=C(C=C3)N4CC(OC4=O)COP(=O)(O)O)F",
+    "cid": 11476460
+  },
+  "DB00679": {
+    "id": "DB00679",
+    "name": "Thioridazine",
+    "smiles": "CN1CCCCC1CCN2C3=CC=CC=C3SC4=C2C=C(C=C4)SC",
+    "cid": 5452
+  },
+  "DB00393": {
+    "id": "DB00393",
+    "name": "Nimodipine",
+    "smiles": "CC1=C(C(C(=C(N1)C)C(=O)OC(C)C)C2=CC(=CC=C2)[N+](=O)[O-])C(=O)OCCOC",
+    "cid": 4497
+  },
+  "DB00199": {
+    "id": "DB00199",
+    "name": "Erythromycin",
+    "smiles": "CCC1C(C(C(C(=O)C(CC(C(C(C(C(C(=O)O1)C)OC2CC(C(C(O2)C)O)(C)OC)C)OC3C(C(CC(O3)C)N(C)C)O)(C)O)C)C)O)(C)O",
+    "cid": 12560
+  },
+  "DB00177": {
+    "id": "DB00177",
+    "name": "Valsartan",
+    "smiles": "CCCCC(=O)N(CC1=CC=C(C=C1)C2=CC=CC=C2C3=NNN=N3)C(C(C)C)C(=O)O",
+    "cid": 60846
+  },
+  "DB01203": {
+    "id": "DB01203",
+    "name": "Nadolol",
+    "smiles": "CC(C)(C)NCC(COC1=CC=CC2=C1CC(C(C2)O)O)O",
+    "cid": 39147
+  },
+  "DB00285": {
+    "id": "DB00285",
+    "name": "Venlafaxine",
+    "smiles": "CN(C)CC(C1=CC=C(C=C1)OC)C2(CCCCC2)O",
+    "cid": 5656
+  },
+  "DB09117": {
+    "id": "DB09117",
+    "name": "Paraldehyde",
+    "smiles": "CC1OC(OC(O1)C)C",
+    "cid": 31264
+  },
+  "DB08907": {
+    "id": "DB08907",
+    "name": "Canagliflozin",
+    "smiles": "CC1=C(C=C(C=C1)C2C(C(C(C(O2)CO)O)O)O)CC3=CC=C(S3)C4=CC=C(C=C4)F",
+    "cid": 24812758
+  },
+  "DB00813": {
+    "id": "DB00813",
+    "name": "Fentanyl",
+    "smiles": "CCC(=O)N(C1CCN(CC1)CCC2=CC=CC=C2)C3=CC=CC=C3",
+    "cid": 3345
+  },
+  "DB01242": {
+    "id": "DB01242",
+    "name": "Clomipramine",
+    "smiles": "CN(C)CCCN1C2=CC=CC=C2CCC3=C1C=C(C=C3)Cl",
+    "cid": 2801
+  },
+  "DB00601": {
+    "id": "DB00601",
+    "name": "Linezolid",
+    "smiles": "CC(=O)NCC1CN(C(=O)O1)C2=CC(=C(C=C2)N3CCOCC3)F",
+    "cid": 441401
+  },
+  "DB00726": {
+    "id": "DB00726",
+    "name": "Trimipramine",
+    "smiles": "CC(CN1C2=CC=CC=C2CCC3=CC=CC=C31)CN(C)C",
+    "cid": 5584
+  },
+  "DB06201": {
+    "id": "DB06201",
+    "name": "Rufinamide",
+    "smiles": "C1=CC(=C(C(=C1)F)CN2C=C(N=N2)C(=O)N)F",
+    "cid": 129228
+  },
+  "DB01124": {
+    "id": "DB01124",
+    "name": "Tolbutamide",
+    "smiles": "CCCCNC(=O)NS(=O)(=O)C1=CC=C(C=C1)C",
+    "cid": 5505
+  },
+  "DB09083": {
+    "id": "DB09083",
+    "name": "Ivabradine",
+    "smiles": "CN(CCCN1CCC2=CC(=C(C=C2CC1=O)OC)OC)CC3CC4=CC(=C(C=C34)OC)OC",
+    "cid": 132999
+  },
+  "DB00206": {
+    "id": "DB00206",
+    "name": "Reserpine",
+    "smiles": "COC1C(CC2CN3CCC4=C(C3CC2C1C(=O)OC)NC5=C4C=CC(=C5)OC)OC(=O)C6=CC(=C(C(=C6)OC)OC)OC",
+    "cid": 5770
+  },
+  "DB00391": {
+    "id": "DB00391",
+    "name": "Sulpiride",
+    "smiles": "CCN1CCCC1CNC(=O)C2=C(C=CC(=C2)S(=O)(=O)N)OC",
+    "cid": 5355
+  },
+  "DB00458": {
+    "id": "DB00458",
+    "name": "Imipramine",
+    "smiles": "CN(C)CCCN1C2=CC=CC=C2CCC3=CC=CC=C31",
+    "cid": 3696
+  },
+  "DB06684": {
+    "id": "DB06684",
+    "name": "Vilazodone",
+    "smiles": "C1CN(CCN1CCCCC2=CNC3=C2C=C(C=C3)C#N)C4=CC5=C(C=C4)OC(=C5)C(=O)N",
+    "cid": 6918314
+  },
+  "DB00331": {
+    "id": "DB00331",
+    "name": "Metformin",
+    "smiles": "CN(C)C(=N)N=C(N)N",
+    "cid": 4091
+  },
+  "DB01201": {
+    "id": "DB01201",
+    "name": "Rifapentine",
+    "smiles": "CC1C=CC=C(C(=O)NC2=C(C(=C3C(=C2O)C(=C(C4=C3C(=O)C(O4)(OC=CC(C(C(C(C(C(C1O)C)O)C)OC(=O)C)C)OC)C)C)O)O)C=NN5CCN(CC5)C6CCCC6)C",
+    "cid": 135403821
+  },
+  "DB01016": {
+    "id": "DB01016",
+    "name": "Glibenclamide",
+    "smiles": "COC1=C(C=C(C=C1)Cl)C(=O)NCCC2=CC=C(C=C2)S(=O)(=O)NC(=O)NC3CCCCC3",
+    "cid": 3488
+  },
+  "DB09053": {
+    "id": "DB09053",
+    "name": "Ibrutinib",
+    "smiles": "C=CC(=O)N1CCCC(C1)N2C3=NC=NC(=C3C(=N2)C4=CC=C(C=C4)OC5=CC=CC=C5)N",
+    "cid": 24821094
+  },
+  "DB01356": {
+    "id": "DB01356",
+    "name": "Lithium Cation",
+    "smiles": "[Li+]",
+    "cid": 28486
+  },
+  "DB01151": {
+    "id": "DB01151",
+    "name": "Desipramine",
+    "smiles": "CNCCCN1C2=CC=CC=C2CCC3=CC=CC=C31",
+    "cid": 2995
+  },
+  "DB00790": {
+    "id": "DB00790",
+    "name": "Perindopril",
+    "smiles": "CCCC(C(=O)OCC)NC(C)C(=O)N1C2CCCCC2CC1C(=O)O",
+    "cid": 107807
+  },
+  "DB00598": {
+    "id": "DB00598",
+    "name": "Labetalol",
+    "smiles": "CC(CCC1=CC=CC=C1)NCC(C2=CC(=C(C=C2)O)C(=O)N)O",
+    "cid": 3869
+  },
+  "DB08882": {
+    "id": "DB08882",
+    "name": "Linagliptin",
+    "smiles": "CC#CCN1C2=C(N=C1N3CCCC(C3)N)N(C(=O)N(C2=O)CC4=NC5=CC=CC=C5C(=N4)C)C",
+    "cid": 10096344
+  },
+  "DB01235": {
+    "id": "DB01235",
+    "name": "Levodopa",
+    "smiles": "C1=CC(=C(C=C1CC(C(=O)O)N)O)O",
+    "cid": 6047
+  },
+  "DB00401": {
+    "id": "DB00401",
+    "name": "Nisoldipine",
+    "smiles": "CC1=C(C(C(=C(N1)C)C(=O)OCC(C)C)C2=CC=CC=C2[N+](=O)[O-])C(=O)OC",
+    "cid": 4499
+  },
+  "DB00875": {
+    "id": "DB00875",
+    "name": "Flupentixol",
+    "smiles": "C1CN(CCN1CCC=C2C3=CC=CC=C3SC4=C2C=C(C=C4)C(F)(F)F)CCO",
+    "cid": 5281881
+  },
+  "DB01037": {
+    "id": "DB01037",
+    "name": "Selegiline",
+    "smiles": "CC(CC1=CC=CC=C1)N(C)CC#C",
+    "cid": 26757
+  },
+  "DB01395": {
+    "id": "DB01395",
+    "name": "Drospirenone",
+    "smiles": "CC12CCC(=O)C=C1C3CC3C4C2CCC5(C4C6CC6C57CCC(=O)O7)C",
+    "cid": 68873
+  },
+  "DB01367": {
+    "id": "DB01367",
+    "name": "Rasagiline",
+    "smiles": "C#CCNC1CCC2=CC=CC=C12",
+    "cid": 3052776
+  },
+  "DB00497": {
+    "id": "DB00497",
+    "name": "Oxycodone",
+    "smiles": "CN1CCC23C4C(=O)CCC2(C1CC5=C3C(=C(C=C5)OC)O4)O",
+    "cid": 5284603
+  },
+  "DB00381": {
+    "id": "DB00381",
+    "name": "Amlodipine",
+    "smiles": "CCOC(=O)C1=C(NC(=C(C1C2=CC=CC=C2Cl)C(=O)OC)C)COCCN",
+    "cid": 2162
+  },
+  "DB06723": {
+    "id": "DB06723",
+    "name": "Aluminum Hydroxide",
+    "smiles": "[OH-].[OH-].[OH-].[Al+3]",
+    "cid": 10176082
+  },
+  "DB00619": {
+    "id": "DB00619",
+    "name": "Imatinib",
+    "smiles": "CC1=C(C=C(C=C1)NC(=O)C2=CC=C(C=C2)CN3CCN(CC3)C)NC4=NC=CC(=N4)C5=CN=CC=C5",
+    "cid": 5291
+  },
+  "DB01018": {
+    "id": "DB01018",
+    "name": "Guanfacine",
+    "smiles": "C1=CC(=C(C(=C1)Cl)CC(=O)N=C(N)N)Cl",
+    "cid": 3519
+  },
+  "DB01166": {
+    "id": "DB01166",
+    "name": "Cilostazol",
+    "smiles": "C1CCC(CC1)N2C(=NN=N2)CCCCOC3=CC4=C(C=C3)NC(=O)CC4",
+    "cid": 2754
+  },
+  "DB01168": {
+    "id": "DB01168",
+    "name": "Procarbazine",
+    "smiles": "CC(C)NC(=O)C1=CC=C(C=C1)CNNC",
+    "cid": 4915
+  },
+  "DB08893": {
+    "id": "DB08893",
+    "name": "Mirabegron",
+    "smiles": "C1=CC=C(C=C1)C(CNCCC2=CC=C(C=C2)NC(=O)CC3=CSC(=N3)N)O",
+    "cid": 9865528
+  },
+  "DB00571": {
+    "id": "DB00571",
+    "name": "Propranolol",
+    "smiles": "CC(C)NCC(COC1=CC=CC2=CC=CC=C21)O",
+    "cid": 4946
+  },
+  "DB00465": {
+    "id": "DB00465",
+    "name": "Ketorolac",
+    "smiles": "C1CN2C(=CC=C2C(=O)C3=CC=CC=C3)C1C(=O)O",
+    "cid": 3826
+  },
+  "DB00384": {
+    "id": "DB00384",
+    "name": "Triamterene",
+    "smiles": "C1=CC=C(C=C1)C2=NC3=C(N=C(N=C3N=C2N)N)N",
+    "cid": 5546
+  },
+  "DB00705": {
+    "id": "DB00705",
+    "name": "Delavirdine",
+    "smiles": "CC(C)NC1=C(N=CC=C1)N2CCN(CC2)C(=O)C3=CC4=C(N3)C=CC(=C4)NS(=O)(=O)C",
+    "cid": 5625
+  },
+  "DB00187": {
+    "id": "DB00187",
+    "name": "Esmolol",
+    "smiles": "CC(C)NCC(COC1=CC=C(C=C1)CCC(=O)OC)O",
+    "cid": 59768
+  },
+  "DB00934": {
+    "id": "DB00934",
+    "name": "Maprotiline",
+    "smiles": "CNCCCC12CCC(C3=CC=CC=C31)C4=CC=CC=C24",
+    "cid": 4011
+  },
+  "DB01377": {
+    "id": "DB01377",
+    "name": "Magnesium monoxide",
+    "smiles": "[O-2].[Mg+2]",
+    "cid": 6850729
+  },
+  "DB01614": {
+    "id": "DB01614",
+    "name": "Acepromazine",
+    "smiles": "CC(=O)C1=CC2=C(C=C1)SC3=CC=CC=C3N2CCCN(C)C",
+    "cid": 6077
+  },
+  "DB09290": {
+    "id": "DB09290",
+    "name": "Ramosetron",
+    "smiles": "CN1C=C(C2=CC=CC=C21)C(=O)C3CCC4=C(C3)NC=N4",
+    "cid": 108000
+  },
+  "DB00974": {
+    "id": "DB00974",
+    "name": "Ethylenediaminetetraacetic Acid",
+    "smiles": "C(CN(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+    "cid": 6049
+  },
+  "DB00668": {
+    "id": "DB00668",
+    "name": "Epinephrine",
+    "smiles": "CNCC(C1=CC(=C(C=C1)O)O)O",
+    "cid": 5816
+  },
+  "DB01069": {
+    "id": "DB01069",
+    "name": "Promethazine",
+    "smiles": "CC(CN1C2=CC=CC=C2SC3=CC=CC=C31)N(C)C",
+    "cid": 4927
+  },
+  "DB00695": {
+    "id": "DB00695",
+    "name": "Furosemide",
+    "smiles": "C1=COC(=C1)CNC2=CC(=C(C=C2C(=O)O)S(=O)(=O)N)Cl",
+    "cid": 3440
+  },
+  "DB06603": {
+    "id": "DB06603",
+    "name": "Panobinostat",
+    "smiles": "CC1=C(C2=CC=CC=C2N1)CCNCC3=CC=C(C=C3)C=CC(=O)NO",
+    "cid": 6918837
+  },
+  "DB00263": {
+    "id": "DB00263",
+    "name": "Sulfisoxazole",
+    "smiles": "CC1=C(ON=C1C)NS(=O)(=O)C2=CC=C(C=C2)N",
+    "cid": 5344
+  },
+  "DB00264": {
+    "id": "DB00264",
+    "name": "Metoprolol",
+    "smiles": "CC(C)NCC(COC1=CC=C(C=C1)CCOC)O",
+    "cid": 4171
+  },
+  "DB00708": {
+    "id": "DB00708",
+    "name": "Sufentanil",
+    "smiles": "CCC(=O)N(C1=CC=CC=C1)C2(CCN(CC2)CCC3=CC=CS3)COC",
+    "cid": 41693
+  },
+  "DB00903": {
+    "id": "DB00903",
+    "name": "Ethacrynic Acid",
+    "smiles": "CCC(=C)C(=O)C1=C(C(=C(C=C1)OCC(=O)O)Cl)Cl",
+    "cid": 3278
+  },
+  "DB01251": {
+    "id": "DB01251",
+    "name": "Gliquidone",
+    "smiles": "CC1(C2=C(C=C(C=C2)OC)C(=O)N(C1=O)CCC3=CC=C(C=C3)S(=O)(=O)NC(=O)NC4CCCCC4)C",
+    "cid": 91610
+  },
+  "DB00414": {
+    "id": "DB00414",
+    "name": "Acetohexamide",
+    "smiles": "CC(=O)C1=CC=C(C=C1)S(=O)(=O)NC(=O)NC2CCCCC2",
+    "cid": 1989
+  },
+  "DB04876": {
+    "id": "DB04876",
+    "name": "Vildagliptin",
+    "smiles": "C1CC(N(C1)C(=O)CNC23CC4CC(C2)CC(C4)(C3)O)C#N",
+    "cid": 6918537
+  },
+  "DB04844": {
+    "id": "DB04844",
+    "name": "Tetrabenazine",
+    "smiles": "CC(C)CC1CN2CCC3=CC(=C(C=C3C2CC1=O)OC)OC",
+    "cid": 6018
+  },
+  "DB06700": {
+    "id": "DB06700",
+    "name": "Desvenlafaxine",
+    "smiles": "CN(C)CC(C1=CC=C(C=C1)O)C2(CCCCC2)O",
+    "cid": 125017
+  },
+  "DB09271": {
+    "id": "DB09271",
+    "name": "Cimetropium",
+    "smiles": "C[N+]1(C2CC(CC1C3C2O3)OC(=O)C(CO)C4=CC=CC=C4)CC5CC5",
+    "cid": 20054871
+  },
+  "DB00316": {
+    "id": "DB00316",
+    "name": "Acetaminophen",
+    "smiles": "CC(=O)NC1=CC=C(C=C1)O",
+    "cid": 1983
+  },
+  "DB04896": {
+    "id": "DB04896",
+    "name": "Dextromilnacipran",
+    "smiles": "CCN(CC)C(=O)C1(CC1CN)C2=CC=CC=C2",
+    "cid": 11622909
+  },
+  "DB00328": {
+    "id": "DB00328",
+    "name": "Indomethacin",
+    "smiles": "CC1=C(C2=C(N1C(=O)C3=CC=C(C=C3)Cl)C=CC(=C2)OC)CC(=O)O",
+    "cid": 3715
+  },
+  "DB00635": {
+    "id": "DB00635",
+    "name": "Prednisone",
+    "smiles": "CC12CC(=O)C3C(C1CCC2(C(=O)CO)O)CCC4=CC(=O)C=CC34C",
+    "cid": 5865
+  },
+  "DB01050": {
+    "id": "DB01050",
+    "name": "Ibuprofen, (+-)-",
+    "smiles": "CC(C)CC1=CC=C(C=C1)C(C)C(=O)O",
+    "cid": 3672
+  },
+  "DB00482": {
+    "id": "DB00482",
+    "name": "Celecoxib",
+    "smiles": "CC1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F",
+    "cid": 2662
+  },
+  "DB01009": {
+    "id": "DB01009",
+    "name": "Ketoprofen",
+    "smiles": "CC(C1=CC(=CC=C1)C(=O)C2=CC=CC=C2)C(=O)O",
+    "cid": 3825
+  },
+  "DB00860": {
+    "id": "DB00860",
+    "name": "Prednisolone",
+    "smiles": "CC12CC(C3C(C1CCC2(C(=O)CO)O)CCC4=CC(=O)C=CC34C)O",
+    "cid": 5755
+  },
+  "DB06704": {
+    "id": "DB06704",
+    "name": "3-Iodobenzylguanidine",
+    "smiles": "C1=CC(=CC(=C1)I)CN=C(N)N",
+    "cid": 60860
+  },
+  "DB09268": {
+    "id": "DB09268",
+    "name": "Picosulfuric acid",
+    "smiles": "C1=CC=NC(=C1)C(C2=CC=C(C=C2)OS(=O)(=O)O)C3=CC=C(C=C3)OS(=O)(=O)O",
+    "cid": 5243
+  },
+  "DB00712": {
+    "id": "DB00712",
+    "name": "Flurbiprofen",
+    "smiles": "CC(C1=CC(=C(C=C1)C2=CC=CC=C2)F)C(=O)O",
+    "cid": 3394
+  },
+  "DB00991": {
+    "id": "DB00991",
+    "name": "Oxaprozin",
+    "smiles": "C1=CC=C(C=C1)C2=C(OC(=N2)CCC(=O)O)C3=CC=CC=C3",
+    "cid": 4614
+  },
+  "DB00367": {
+    "id": "DB00367",
+    "name": "Levonorgestrel",
+    "smiles": "CCC12CCC3C(C1CCC2(C#C)O)CCC4=CC(=O)CCC34",
+    "cid": 13109
+  },
+  "DB00784": {
+    "id": "DB00784",
+    "name": "Mefenamic Acid",
+    "smiles": "CC1=C(C(=CC=C1)NC2=CC=CC=C2C(=O)O)C",
+    "cid": 4044
+  },
+  "DB01600": {
+    "id": "DB01600",
+    "name": "Tiaprofenic Acid",
+    "smiles": "CC(C1=CC=C(S1)C(=O)C2=CC=CC=C2)C(=O)O",
+    "cid": 5468
+  },
+  "DB00904": {
+    "id": "DB00904",
+    "name": "Ondansetron",
+    "smiles": "CC1=NC=CN1CC2CCC3=C(C2=O)C4=CC=CC=C4N3C",
+    "cid": 4595
+  },
+  "DB00573": {
+    "id": "DB00573",
+    "name": "Fenoprofen",
+    "smiles": "CC(C1=CC(=CC=C1)OC2=CC=CC=C2)C(=O)O",
+    "cid": 3342
+  },
+  "DB00457": {
+    "id": "DB00457",
+    "name": "Prazosin",
+    "smiles": "COC1=C(C=C2C(=C1)C(=NC(=N2)N3CCN(CC3)C(=O)C4=CC=CO4)N)OC",
+    "cid": 4893
+  },
+  "DB00248": {
+    "id": "DB00248",
+    "name": "Cabergoline",
+    "smiles": "CCNC(=O)N(CCCN(C)C)C(=O)C1CC2C(CC3=CNC4=CC=CC2=C34)N(C1)CC=C",
+    "cid": 54746
+  },
+  "DB00749": {
+    "id": "DB00749",
+    "name": "Etodolac",
+    "smiles": "CCC1=C2C(=CC=C1)C3=C(N2)C(OCC3)(CC)CC(=O)O",
+    "cid": 3308
+  },
+  "DB00605": {
+    "id": "DB00605",
+    "name": "Sulindac",
+    "smiles": "CC1=C(C2=C(C1=CC3=CC=C(C=C3)S(=O)C)C=CC(=C2)F)CC(=O)O",
+    "cid": 1548887
+  },
+  "DB00500": {
+    "id": "DB00500",
+    "name": "Tolmetin",
+    "smiles": "CC1=CC=C(C=C1)C(=O)C2=CC=C(N2C)CC(=O)O",
+    "cid": 5509
+  },
+  "DB01579": {
+    "id": "DB01579",
+    "name": "Phendimetrazine",
+    "smiles": "CC1C(OCCN1C)C2=CC=CC=C2",
+    "cid": 30487
+  },
+  "DB00861": {
+    "id": "DB00861",
+    "name": "Diflunisal",
+    "smiles": "C1=CC(=C(C=C1C2=C(C=C(C=C2)F)F)C(=O)O)O",
+    "cid": 3059
+  },
+  "DB00461": {
+    "id": "DB00461",
+    "name": "Nabumetone",
+    "smiles": "CC(=O)CCC1=CC2=C(C=C1)C=C(C=C2)OC",
+    "cid": 4409
+  },
+  "DB00612": {
+    "id": "DB00612",
+    "name": "Bisoprolol",
+    "smiles": "CC(C)NCC(COC1=CC=C(C=C1)COCCOC(C)C)O",
+    "cid": 2405
+  },
+  "DB00959": {
+    "id": "DB00959",
+    "name": "Methylprednisolone",
+    "smiles": "CC1CC2C3CCC(C3(CC(C2C4(C1=CC(=O)C=C4)C)O)C)(C(=O)CO)O",
+    "cid": 6741
+  },
+  "DB00479": {
+    "id": "DB00479",
+    "name": "Amikacin",
+    "smiles": "C1C(C(C(C(C1NC(=O)C(CCN)O)OC2C(C(C(C(O2)CO)O)N)O)O)OC3C(C(C(C(O3)CN)O)O)O)N",
+    "cid": 37768
+  },
+  "DB00684": {
+    "id": "DB00684",
+    "name": "Tobramycin",
+    "smiles": "C1C(C(C(C(C1N)OC2C(C(C(C(O2)CO)O)N)O)O)OC3C(CC(C(O3)CN)O)N)N",
+    "cid": 36294
+  },
+  "DB08816": {
+    "id": "DB08816",
+    "name": "Ticagrelor",
+    "smiles": "CCCSC1=NC(=C2C(=N1)N(N=N2)C3CC(C(C3O)O)OCCO)NC4CC4C5=CC(=C(C=C5)F)F",
+    "cid": 9871419
+  },
+  "DB09026": {
+    "id": "DB09026",
+    "name": "Aliskiren",
+    "smiles": "CC(C)C(CC1=CC(=C(C=C1)OC)OCCCOC)CC(C(CC(C(C)C)C(=O)NCC(C)(C)C(=O)N)O)N",
+    "cid": 5493444
+  },
+  "DB00294": {
+    "id": "DB00294",
+    "name": "Etonogestrel",
+    "smiles": "CCC12CC(=C)C3C(C1CCC2(C#C)O)CCC4=CC(=O)CCC34",
+    "cid": 6917715
+  },
+  "DB00203": {
+    "id": "DB00203",
+    "name": "Sildenafil",
+    "smiles": "CCCC1=NN(C2=C1N=C(NC2=O)C3=C(C=CC(=C3)S(=O)(=O)N4CCN(CC4)C)OCC)C",
+    "cid": 135398744
+  },
+  "DB00657": {
+    "id": "DB00657",
+    "name": "Mecamylamine",
+    "smiles": "CC1(C2CCC(C2)C1(C)NC)C",
+    "cid": 4032
+  },
+  "DB01114": {
+    "id": "DB01114",
+    "name": "(+-)-Chlorpheniramine",
+    "smiles": "CN(C)CCC(C1=CC=C(C=C1)Cl)C2=CC=CC=N2",
+    "cid": 2725
+  },
+  "DB01621": {
+    "id": "DB01621",
+    "name": "Pipotiazine",
+    "smiles": "CN(C)S(=O)(=O)C1=CC2=C(C=C1)SC3=CC=CC=C3N2CCCN4CCC(CC4)CCO",
+    "cid": 62867
+  },
+  "DB06414": {
+    "id": "DB06414",
+    "name": "Etravirine",
+    "smiles": "CC1=CC(=CC(=C1OC2=NC(=NC(=C2Br)N)NC3=CC=C(C=C3)C#N)C)C#N",
+    "cid": 193962
+  },
+  "DB09049": {
+    "id": "DB09049",
+    "name": "Naloxegol",
+    "smiles": "COCCOCCOCCOCCOCCOCCOCCOC1CCC2(C3CC4=C5C2(C1OC5=C(C=C4)O)CCN3CC=C)O",
+    "cid": 56959087
+  },
+  "DB00983": {
+    "id": "DB00983",
+    "name": "Formoterol",
+    "smiles": "CC(CC1=CC=C(C=C1)OC)NCC(C2=CC(=C(C=C2)O)NC=O)O",
+    "cid": 3410
+  },
+  "DB00035": {
+    "id": "DB00035",
+    "name": "Desmopressin",
+    "smiles": "C1CC(N(C1)C(=O)C2CSSCCC(=O)NC(C(=O)NC(C(=O)NC(C(=O)NC(C(=O)N2)CC(=O)N)CCC(=O)N)CC3=CC=CC=C3)CC4=CC=C(C=C4)O)C(=O)NC(CCCN=C(N)N)C(=O)NCC(=O)N",
+    "cid": 5311065
+  },
+  "DB00421": {
+    "id": "DB00421",
+    "name": "Spironolactone",
+    "smiles": "CC(=O)SC1CC2=CC(=O)CCC2(C3C1C4CCC5(C4(CC3)C)CCC(=O)O5)C",
+    "cid": 5833
+  },
+  "DB09280": {
+    "id": "DB09280",
+    "name": "Lumacaftor",
+    "smiles": "CC1=C(N=C(C=C1)NC(=O)C2(CC2)C3=CC4=C(C=C3)OC(O4)(F)F)C5=CC(=CC=C5)C(=O)O",
+    "cid": 16678941
+  },
+  "DB00877": {
+    "id": "DB00877",
+    "name": "Sirolimus",
+    "smiles": "CC1CCC2CC(C(=CC=CC=CC(CC(C(=O)C(C(C(=CC(C(=O)CC(OC(=O)C3CCCCN3C(=O)C(=O)C1(O2)O)C(C)CC4CCC(C(C4)OC)O)C)C)O)OC)C)C)C)OC",
+    "cid": 5284616
+  },
+  "DB00641": {
+    "id": "DB00641",
+    "name": "Simvastatin",
+    "smiles": "CCC(C)(C)C(=O)OC1CC(C=C2C1C(C(C=C2)C)CCC3CC(CC(=O)O3)O)C",
+    "cid": 54454
+  },
+  "DB00289": {
+    "id": "DB00289",
+    "name": "Atomoxetine",
+    "smiles": "CC1=CC=CC=C1OC(CCNC)C2=CC=CC=C2",
+    "cid": 54841
+  },
+  "DB00404": {
+    "id": "DB00404",
+    "name": "Alprazolam",
+    "smiles": "CC1=NN=C2N1C3=C(C=C(C=C3)Cl)C(=NC2)C4=CC=CC=C4",
+    "cid": 2118
+  },
+  "DB00745": {
+    "id": "DB00745",
+    "name": "Modafinil",
+    "smiles": "C1=CC=C(C=C1)C(C2=CC=CC=C2)S(=O)CC(=O)N",
+    "cid": 4236
+  },
+  "DB06212": {
+    "id": "DB06212",
+    "name": "Samsca",
+    "smiles": "CC1=CC=CC=C1C(=O)NC2=CC(=C(C=C2)C(=O)N3CCCC(C4=C3C=CC(=C4)Cl)O)C",
+    "cid": 443894
+  },
+  "DB00871": {
+    "id": "DB00871",
+    "name": "Terbutaline",
+    "smiles": "CC(C)(C)NCC(C1=CC(=CC(=C1)O)O)O",
+    "cid": 5403
+  },
+  "DB00988": {
+    "id": "DB00988",
+    "name": "Dopamine",
+    "smiles": "C1=CC(=C(C=C1CCN)O)O",
+    "cid": 681
+  },
+  "DB00996": {
+    "id": "DB00996",
+    "name": "Gabapentin",
+    "smiles": "C1CCC(CC1)(CC(=O)O)CN",
+    "cid": 3446
+  },
+  "DB00537": {
+    "id": "DB00537",
+    "name": "Ciprofloxacin",
+    "smiles": "C1CC1N2C=C(C(=O)C3=CC(=C(C=C32)N4CCNCC4)F)C(=O)O",
+    "cid": 2764
+  },
+  "DB01244": {
+    "id": "DB01244",
+    "name": "Bepridil",
+    "smiles": "CC(C)COCC(CN(CC1=CC=CC=C1)C2=CC=CC=C2)N3CCCC3",
+    "cid": 2351
+  },
+  "DB04924": {
+    "id": "DB04924",
+    "name": "Itopride",
+    "smiles": "CN(C)CCOC1=CC=C(C=C1)CNC(=O)C2=CC(=C(C=C2)OC)OC",
+    "cid": 3792
+  },
+  "DB00608": {
+    "id": "DB00608",
+    "name": "Chloroquine",
+    "smiles": "CCN(CC)CCCC(C)NC1=C2C=CC(=CC2=NC=C1)Cl",
+    "cid": 2719
+  },
+  "DB00949": {
+    "id": "DB00949",
+    "name": "Felbamate",
+    "smiles": "C1=CC=C(C=C1)C(COC(=O)N)COC(=O)N",
+    "cid": 3331
+  },
+  "DB01198": {
+    "id": "DB01198",
+    "name": "Zopiclone",
+    "smiles": "CN1CCN(CC1)C(=O)OC2C3=NC=CN=C3C(=O)N2C4=NC=C(C=C4)Cl",
+    "cid": 5735
+  },
+  "DB01394": {
+    "id": "DB01394",
+    "name": "N-(5,6,7,9-Tetrahydro-1,2,3,10-tetramethoxy-9-oxobenzo(a)heptalen-7-yl)acetamide",
+    "smiles": "CC(=O)NC1CCC2=CC(=C(C(=C2C3=CC=C(C(=O)C=C13)OC)OC)OC)OC",
+    "cid": 2833
+  },
+  "DB00741": {
+    "id": "DB00741",
+    "name": "Cortisol",
+    "smiles": "CC12CCC(=O)C=C1CCC3C2C(CC4(C3CCC4(C(=O)CO)O)C)O",
+    "cid": 5754
+  },
+  "DB04841": {
+    "id": "DB04841",
+    "name": "Flunarizine",
+    "smiles": "C1CN(CCN1CC=CC2=CC=CC=C2)C(C3=CC=C(C=C3)F)C4=CC=C(C=C4)F",
+    "cid": 941361
+  },
+  "DB00318": {
+    "id": "DB00318",
+    "name": "Codeine",
+    "smiles": "CN1CCC23C4C1CC5=C2C(=C(C=C5)OC)OC3C(C=C4)O",
+    "cid": 5284371
+  },
+  "DB01288": {
+    "id": "DB01288",
+    "name": "Fenoterol",
+    "smiles": "CC(CC1=CC=C(C=C1)O)NCC(C2=CC(=CC(=C2)O)O)O",
+    "cid": 3343
+  },
+  "DB00897": {
+    "id": "DB00897",
+    "name": "Triazolam",
+    "smiles": "CC1=NN=C2N1C3=C(C=C(C=C3)Cl)C(=NC2)C4=CC=CC=C4Cl",
+    "cid": 5556
+  },
+  "DB09282": {
+    "id": "DB09282",
+    "name": "Molsidomine",
+    "smiles": "CCOC(=NC1=C[N+](=NO1)N2CCOCC2)[O-]",
+    "cid": 5353788
+  },
+  "DB00241": {
+    "id": "DB00241",
+    "name": "Butalbital",
+    "smiles": "CC(C)CC1(C(=O)NC(=O)NC1=O)CC=C",
+    "cid": 2481
+  },
+  "DB00388": {
+    "id": "DB00388",
+    "name": "Phenylephrine",
+    "smiles": "CNCC(C1=CC(=CC=C1)O)O",
+    "cid": 6041
+  },
+  "DB00683": {
+    "id": "DB00683",
+    "name": "Midazolam",
+    "smiles": "CC1=NC=C2N1C3=C(C=C(C=C3)Cl)C(=NC2)C4=CC=CC=C4F",
+    "cid": 4192
+  },
+  "DB01178": {
+    "id": "DB01178",
+    "name": "Chlormezanone",
+    "smiles": "CN1C(S(=O)(=O)CCC1=O)C2=CC=C(C=C2)Cl",
+    "cid": 2717
+  },
+  "DB08880": {
+    "id": "DB08880",
+    "name": "Teriflunomide",
+    "smiles": "CC(=C(C#N)C(=O)NC1=CC=C(C=C1)C(F)(F)F)O",
+    "cid": 54684141
+  },
+  "DB09102": {
+    "id": "DB09102",
+    "name": "Daclatasvir",
+    "smiles": "CC(C)C(C(=O)N1CCCC1C2=NC=C(N2)C3=CC=C(C=C3)C4=CC=C(C=C4)C5=CN=C(N5)C6CCCN6C(=O)C(C(C)C)NC(=O)OC)NC(=O)OC",
+    "cid": 25154714
+  },
+  "DB01259": {
+    "id": "DB01259",
+    "name": "Lapatinib",
+    "smiles": "CS(=O)(=O)CCNCC1=CC=C(O1)C2=CC3=C(C=C2)N=CN=C3NC4=CC(=C(C=C4)OCC5=CC(=CC=C5)F)Cl",
+    "cid": 208908
+  },
+  "DB00195": {
+    "id": "DB00195",
+    "name": "Betaxolol",
+    "smiles": "CC(C)NCC(COC1=CC=C(C=C1)CCOCC2CC2)O",
+    "cid": 2369
+  },
+  "DB00706": {
+    "id": "DB00706",
+    "name": "Tamsulosin",
+    "smiles": "CCOC1=CC=CC=C1OCCNC(C)CC2=CC(=C(C=C2)OC)S(=O)(=O)N",
+    "cid": 129211
+  },
+  "DB00227": {
+    "id": "DB00227",
+    "name": "Lovastatin",
+    "smiles": "CCC(C)C(=O)OC1CC(C=C2C1C(C(C=C2)C)CCC3CC(CC(=O)O3)O)C",
+    "cid": 53232
+  },
+  "DB00819": {
+    "id": "DB00819",
+    "name": "Acetazolamide",
+    "smiles": "CC(=O)NC1=NN=C(S1)S(=O)(=O)N",
+    "cid": 1986
+  },
+  "DB00232": {
+    "id": "DB00232",
+    "name": "Methyclothiazide",
+    "smiles": "CN1C(NC2=CC(=C(C=C2S1(=O)=O)S(=O)(=O)N)Cl)CCl",
+    "cid": 4121
+  },
+  "DB00320": {
+    "id": "DB00320",
+    "name": "Dihydroergotamine",
+    "smiles": "CC1(C(=O)N2C(C(=O)N3CCCC3C2(O1)O)CC4=CC=CC=C4)NC(=O)C5CC6C(CC7=CNC8=CC=CC6=C78)N(C5)C",
+    "cid": 10531
+  },
+  "DB00180": {
+    "id": "DB00180",
+    "name": "Flunisolide",
+    "smiles": "CC1(OC2CC3C4CC(C5=CC(=O)C=CC5(C4C(CC3(C2(O1)C(=O)CO)C)O)C)F)C",
+    "cid": 82153
+  },
+  "DB00696": {
+    "id": "DB00696",
+    "name": "Ergotamine",
+    "smiles": "CC1(C(=O)N2C(C(=O)N3CCCC3C2(O1)O)CC4=CC=CC=C4)NC(=O)C5CN(C6CC7=CNC8=CC=CC(=C78)C6=C5)C",
+    "cid": 8223
+  },
+  "DB00373": {
+    "id": "DB00373",
+    "name": "Timolol",
+    "smiles": "CC(C)(C)NCC(COC1=NSN=C1N2CCOCC2)O",
+    "cid": 33624
+  },
+  "DB01200": {
+    "id": "DB01200",
+    "name": "Bromocriptine",
+    "smiles": "CC(C)CC1C(=O)N2CCCC2C3(N1C(=O)C(O3)(C(C)C)NC(=O)C4CN(C5CC6=C(NC7=CC=CC(=C67)C5=C4)Br)C)O",
+    "cid": 31101
+  },
+  "DB00590": {
+    "id": "DB00590",
+    "name": "Doxazosin",
+    "smiles": "COC1=C(C=C2C(=C1)C(=NC(=N2)N3CCN(CC3)C(=O)C4COC5=CC=CC=C5O4)N)OC",
+    "cid": 3157
+  },
+  "DB00396": {
+    "id": "DB00396",
+    "name": "Progesterone",
+    "smiles": "CC(=O)C1CCC2C1(CCC3C2CCC4=CC(=O)CCC34C)C",
+    "cid": 5994
+  },
+  "DB00611": {
+    "id": "DB00611",
+    "name": "(1R,9S,10S)-17-(cyclobutylmethyl)-17-azatetracyclo[7.5.3.01,10.02,7]heptadeca-2(7),3,5-triene-4,10-diol",
+    "smiles": "C1CCC2(C3CC4=C(C2(C1)CCN3CC5CCC5)C=C(C=C4)O)O",
+    "cid": 6916249
+  },
+  "DB09071": {
+    "id": "DB09071",
+    "name": "Tasimelteon",
+    "smiles": "CCC(=O)NCC1CC1C2=C3CCOC3=CC=C2",
+    "cid": 10220503
+  },
+  "DB05109": {
+    "id": "DB05109",
+    "name": "Trabectedin",
+    "smiles": "CC1=CC2=C(C3C4C5C6=C(C(=C7C(=C6C(N4C(C(C2)N3C)O)COC(=O)C8(CS5)C9=CC(=C(C=C9CCN8)O)OC)OCO7)C)OC(=O)C)C(=C1OC)O",
+    "cid": 108150
+  },
+  "DB00449": {
+    "id": "DB00449",
+    "name": "Dipivefrin",
+    "smiles": "CC(C)(C)C(=O)OC1=C(C=C(C=C1)C(CNC)O)OC(=O)C(C)(C)C",
+    "cid": 3105
+  },
+  "DB00935": {
+    "id": "DB00935",
+    "name": "Oxymetazoline",
+    "smiles": "CC1=CC(=C(C(=C1CC2=NCCN2)C)O)C(C)(C)C",
+    "cid": 4636
+  },
+  "DB06711": {
+    "id": "DB06711",
+    "name": "Naphazoline",
+    "smiles": "C1CN=C(N1)CC2=CC=CC3=CC=CC=C32",
+    "cid": 4436
+  },
+  "DB00762": {
+    "id": "DB00762",
+    "name": "Irinotecan",
+    "smiles": "CCC1=C2CN3C(=CC4=C(C3=O)COC(=O)C4(CC)O)C2=NC5=C1C=C(C=C5)OC(=O)N6CCC(CC6)N7CCCCC7",
+    "cid": 60838
+  },
+  "DB00841": {
+    "id": "DB00841",
+    "name": "Dobutamine",
+    "smiles": "CC(CCC1=CC=C(C=C1)O)NCCC2=CC(=C(C=C2)O)O",
+    "cid": 36811
+  },
+  "DB00588": {
+    "id": "DB00588",
+    "name": "Fluticasone Propionate",
+    "smiles": "CCC(=O)OC1(C(CC2C1(CC(C3(C2CC(C4=CC(=O)C=CC43C)F)F)O)C)C)C(=O)SCF",
+    "cid": 444036
+  },
+  "DB09030": {
+    "id": "DB09030",
+    "name": "Vorapaxar",
+    "smiles": "CCOC(=O)NC1CCC2C(C1)CC3C(C2C=CC4=NC=C(C=C4)C5=CC(=CC=C5)F)C(OC3=O)C",
+    "cid": 10077130
+  },
+  "DB06218": {
+    "id": "DB06218",
+    "name": "Lacosamide",
+    "smiles": "CC(=O)NC(COC)C(=O)NCC1=CC=CC=C1",
+    "cid": 219078
+  },
+  "DB09104": {
+    "id": "DB09104",
+    "name": "Magnesium Hydroxide",
+    "smiles": "[OH-].[OH-].[Mg+2]",
+    "cid": 73981
+  },
+  "DB00575": {
+    "id": "DB00575",
+    "name": "Clonidine",
+    "smiles": "C1CN=C(N1)NC2=C(C=CC=C2Cl)Cl",
+    "cid": 2803
+  },
+  "DB04905": {
+    "id": "DB04905",
+    "name": "Tesmilifene",
+    "smiles": "CCN(CC)CCOC1=CC=C(C=C1)CC2=CC=CC=C2",
+    "cid": 108092
+  },
+  "DB00313": {
+    "id": "DB00313",
+    "name": "Valproic Acid",
+    "smiles": "CCCC(CCC)C(=O)O",
+    "cid": 3121
+  },
+  "DB01253": {
+    "id": "DB01253",
+    "name": "Ergometrine",
+    "smiles": "CC(CO)NC(=O)C1CN(C2CC3=CNC4=CC=CC(=C34)C2=C1)C",
+    "cid": 443884
+  },
+  "DB00460": {
+    "id": "DB00460",
+    "name": "Visudyne",
+    "smiles": "CC1=C(C2=CC3=NC(=CC4=C(C(=C(N4)C=C5C6(C(C(=CC=C6C(=N5)C=C1N2)C(=O)OC)C(=O)OC)C)C)CCC(=O)OC)C(=C3C)CCC(=O)O)C=C",
+    "cid": 5362420
+  },
+  "DB00213": {
+    "id": "DB00213",
+    "name": "Pantoprazole",
+    "smiles": "COC1=C(C(=NC=C1)CS(=O)C2=NC3=C(N2)C=C(C=C3)OC(F)F)OC",
+    "cid": 4679
+  },
+  "DB01197": {
+    "id": "DB01197",
+    "name": "Captopril",
+    "smiles": "CC(CS)C(=O)N1CCCC1C(=O)O",
+    "cid": 44093
+  },
+  "DB00732": {
+    "id": "DB00732",
+    "name": "Atracurium Besylate",
+    "smiles": "C[N+]1(CCC2=CC(=C(C=C2C1CC3=CC(=C(C=C3)OC)OC)OC)OC)CCC(=O)OCCCCCOC(=O)CC[N+]4(CCC5=CC(=C(C=C5C4CC6=CC(=C(C=C6)OC)OC)OC)OC)C.C1=CC=C(C=C1)S(=O)(=O)[O-].C1=CC=C(C=C1)S(=O)(=O)[O-]",
+    "cid": 47320
+  },
+  "DB00304": {
+    "id": "DB00304",
+    "name": "Desogestrel",
+    "smiles": "CCC12CC(=C)C3C(C1CCC2(C#C)O)CCC4=CCCCC34",
+    "cid": 40973
+  },
+  "DB00475": {
+    "id": "DB00475",
+    "name": "7-Chloro-2-(methylimino)-5-phenyl-2,3-dihydro-4H-1,4-benzodiazepin-4-ol",
+    "smiles": "CN=C1CN(C(=C2C=C(C=CC2=N1)Cl)C3=CC=CC=C3)O",
+    "cid": 2712
+  },
+  "DB01156": {
+    "id": "DB01156",
+    "name": "Bupropion",
+    "smiles": "CC(C(=O)C1=CC(=CC=C1)Cl)NC(C)(C)C",
+    "cid": 444
+  },
+  "DB00884": {
+    "id": "DB00884",
+    "name": "Risedronate",
+    "smiles": "C1=CC(=CN=C1)CC(O)(P(=O)(O)O)P(=O)(O)O",
+    "cid": 5245
+  },
+  "DB01143": {
+    "id": "DB01143",
+    "name": "Amifostine",
+    "smiles": "C(CN)CNCCSP(=O)(O)O",
+    "cid": 2141
+  },
+  "DB01075": {
+    "id": "DB01075",
+    "name": "Diphenhydramine",
+    "smiles": "CN(C)CCOC(C1=CC=CC=C1)C2=CC=CC=C2",
+    "cid": 3100
+  },
+  "DB00163": {
+    "id": "DB00163",
+    "name": "alpha-Tocopherol",
+    "smiles": "CC1=C(C2=C(CCC(O2)(C)CCCC(C)CCCC(C)CCCC(C)C)C(=C1O)C)C",
+    "cid": 14985
+  },
+  "DB01024": {
+    "id": "DB01024",
+    "name": "Mycophenolic Acid",
+    "smiles": "CC1=C2COC(=O)C2=C(C(=C1OC)CC=C(C)CCC(=O)O)O",
+    "cid": 446541
+  },
+  "DB01036": {
+    "id": "DB01036",
+    "name": "Tolterodine",
+    "smiles": "CC1=CC(=C(C=C1)O)C(CCN(C(C)C)C(C)C)C2=CC=CC=C2",
+    "cid": 443879
+  },
+  "DB00881": {
+    "id": "DB00881",
+    "name": "Quinapril",
+    "smiles": "CCOC(=O)C(CCC1=CC=CC=C1)NC(C)C(=O)N2CC3=CC=CC=C3CC2C(=O)O",
+    "cid": 54892
+  },
+  "DB00489": {
+    "id": "DB00489",
+    "name": "Sotalol",
+    "smiles": "CC(C)NCC(C1=CC=C(C=C1)NS(=O)(=O)C)O",
+    "cid": 5253
+  },
+  "DB08896": {
+    "id": "DB08896",
+    "name": "Regorafenib",
+    "smiles": "CNC(=O)C1=NC=CC(=C1)OC2=CC(=C(C=C2)NC(=O)NC3=CC(=C(C=C3)Cl)C(F)(F)F)F",
+    "cid": 11167602
+  },
+  "DB08867": {
+    "id": "DB08867",
+    "name": "Ulipristal",
+    "smiles": "CC(=O)C1(CCC2C1(CC(C3=C4CCC(=O)C=C4CCC23)C5=CC=C(C=C5)N(C)C)C)O",
+    "cid": 13559281
+  },
+  "DB09027": {
+    "id": "DB09027",
+    "name": "Ledipasvir",
+    "smiles": "CC(C)C(C(=O)N1CC2(CC2)CC1C3=NC=C(N3)C4=CC5=C(C=C4)C6=C(C5(F)F)C=C(C=C6)C7=CC8=C(C=C7)N=C(N8)C9C1CCC(C1)N9C(=O)C(C(C)C)NC(=O)OC)NC(=O)OC",
+    "cid": 67505836
+  }
+}

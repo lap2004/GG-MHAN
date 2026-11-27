@@ -1,0 +1,21 @@
+model:
+  name: "baseline_mlp"
+  in_dim: 256
+  hidden_dim: 128
+  dropout: 0.2
+
+data:
+  processed_dir: "data/processed"
+  split_type: "random_pair"  # or "drug_disjoint"
+  train_ratio: 0.8
+  val_ratio: 0.1
+  batch_size: 64
+  seed: 42
+
+training:
+  epochs: 25
+  lr: 0.001
+  weight_decay: 0.0001
+  patience: 7
+  checkpoint_dir: "checkpoints"
+

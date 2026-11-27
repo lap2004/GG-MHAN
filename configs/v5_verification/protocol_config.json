@@ -1,0 +1,88 @@
+{
+  "protocol_version": "V5.0-FROZEN",
+  "git_base_commit": "774f736127ca71fbaf3feb8f6c1ac3003c057119",
+  "branch": "verification/v5-final-evidence",
+  "environment": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+    "pytorch": "2.5.0+cpu",
+    "cuda_available": false,
+    "gpu_hardware": "NVIDIA GeForce RTX 3050 Laptop GPU (Driver 610.60, CUDA 13.3)",
+    "torch_execution_device": "CPU",
+    "rdkit": "2026.09.1",
+    "sklearn": "1.5.1"
+  },
+  "seeds": [
+    42,
+    123,
+    999,
+    2026,
+    3407
+  ],
+  "hyperparameters": {
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "optimizer": "AdamW",
+    "scheduler": "CosineAnnealingLR",
+    "max_epochs": 25,
+    "patience": 7,
+    "batch_size_train": 512,
+    "batch_size_val_test": 1024,
+    "hidden_dim": 256,
+    "embed_dim": 128,
+    "num_heads": 4,
+    "num_gnn_layers": 2,
+    "dropout": 0.1,
+    "classification_threshold": 0.5
+  },
+  "file_hashes": {
+    "data/v3_real/ChCh-Miner.tsv.gz": {
+      "sha256": "BA3EBE7522AAD0D15742F9917780DEC8329E91B8C28131CE8D9E5370A7BA7219",
+      "size": 206802
+    },
+    "data/v3_real/ChCh-Miner.tsv": {
+      "sha256": "91C2347FC085B294CC3E6A87442BD5C2CF34DF70ED72D2D22B687BB182F219DA",
+      "size": 776224
+    },
+    "data/v3_real/drug_structures_cache.json": {
+      "sha256": "E563BCCC96ACFF030EDCE025948190F2A98D38837159A626714B1A23D785975C",
+      "size": 69710
+    },
+    "data/v3_real/processed/interaction_pairs.csv": {
+      "sha256": "5CE195CFE8497F3A257BD15CF3F56003FD274FDDF61B424256C28BBCC7FAE105",
+      "size": 2000563
+    },
+    "data/v3_real/processed/molecular_features.npy": {
+      "sha256": "CD9DFE2E2FEAF6C27AB3568D4A8DFE7FB802521534121CA23C5A66DD4502F3F7",
+      "size": 1638528
+    },
+    "data/v3_real/processed/drugs.json": {
+      "sha256": "014E324B673FF47B12D5B4C5EA23AF50B730287363BC95BDE42110D5B2EEBE49",
+      "size": 82695
+    },
+    "src/models/v3/proposed/gg_mhan_v3.py": {
+      "sha256": "A49393AFBFF790ABCAF8258AF488A241603706E1A5910E0A97351DA1469506DC",
+      "size": 7588
+    },
+    "src/models/v3/baselines/mlp.py": {
+      "sha256": "4551DF6E7A1F2B94BB3B079F7906DC5928484A21BF144383339B090841BC53B1",
+      "size": 1264
+    },
+    "src/models/v3/baselines/gat.py": {
+      "sha256": "24926A2DAEA7934BC76D45D87B2348A26083DA57C09D00FB5D5BF9777D99BC7E",
+      "size": 3234
+    },
+    "src/data_v3/splitters.py": {
+      "sha256": "35BB9F01E68BA9A5DCE19FF90DAFD9D3438EA7A52E905E35797AC6CD7AA5C4E4",
+      "size": 3602
+    },
+    "src/data_v3/graph_builder.py": {
+      "sha256": "0ECB9F89ABBD42248FA8E8A3E5474C4CD006E470DC6FD67FD3DD637D717D020B",
+      "size": 1902
+    },
+    "scripts/run_v3_experiments.py": {
+      "sha256": "6542B8DBC47E9CE5CA0C756A0AA94EEF06D417054C58D16EEF004EB4F0D9169C",
+      "size": 32721
+    }
+  }
+}
